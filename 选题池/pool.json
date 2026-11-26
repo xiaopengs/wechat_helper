@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updatedAt": "2026-11-12T01:03:48.001963Z",
+  "updatedAt": "2026-11-26T16:35:00.000000Z",
   "topics": [
     {
       "id": "topic-20260906-001",
@@ -589,23 +589,28 @@
     },
     {
       "id": "topic-20260527-002",
-      "title": "一天4700颗星——Understand-Anything证明「代码理解」正在从阅读变成导航",
-      "angle": "35K星、单日+4,697星，Understand-Anything将代码预计算为可交互知识图谱。结合之前的CodeGraph和Context7，代码理解正在经历一次范式转移：不是让AI更聪明地读代码，而是把代码变成可以探索的地图。",
+      "title": "代码理解从阅读变成导航——Understand-Anything 与它的六路同行者",
+      "angle": "从 Understand-Anything 切入（2026-11-15 GitHub API 实测 92,604★ / 7,901 fork / MIT，仓库已由 Lum1104 迁至 Egonex-AI）。核心论点：代码理解正在从「阅读」变成「导航」——把代码比喻成书就得从头翻，比喻成城市就需要地图；七个产品（Understand-Anything / CodeGraph / DeepWiki / Google CodeWiki / ZRead / Qoder）方向各异却都在做同一件事：让人类不再一行行读代码。关键取舍：Tree-sitter 管结构、LLM 管语义，结构层可复现、语义层随模型升级变准；CodeGraph 走 100% 本地 SQLite 预索引，作者公开 benchmark 脚本可自验；DeepWiki/CodeWiki 走文档生成，ZRead（GLM-4.5）与 Qoder 走国产路线。落点：AI 不再只是代码的生成者，而是代码的导航员。",
       "outline": [
-        "开头：Understand-Anything 35K星，单日4,697星——这不是一个普通项目，是一个信号",
-        "它做了什么：任何代码库→交互式知识图谱→你可以搜索、探索、提问",
-        "技术对比：CodeGraph（项目级预索引）vs Understand-Anything（可视化知识图谱）vs claude-mem（会话记忆）——Context Engineering的三条路径",
-        "为什么这很重要：AI写代码的最大瓶颈不是模型能力，是模型不知道项目里有什么",
-        "范式转移：从AI读代码（被动消费）到AI构建代码地图（主动建模）",
-        "对AI Native Coder：代码理解不再靠LLM实时推理，而是靠预计算的语义结构——这意味着理解质量的飞跃",
-        "升华：代码理解不是让AI更像人，而是让代码本身变得更可理解——这是编码哲学的变化"
+        "开头：39,702★ → 92,604★（2026-11-15 实测），7 个产品同时在改写「代码理解」这件事",
+        "01 范式转移：从坐下来读到用导航，隐喻变了行为就变了",
+        "02 Understand-Anything：多 Agent 管线（scanner/analyzer/architecture-analyzer/tour-builder）→ 交互式知识图谱，Tree-sitter 管结构 + LLM 管语义",
+        "03 CodeGraph：给 Agent 装搜索引擎，7 个开源项目对照实验（省 35% 成本 / 57% tokens / 71% 工具调用），100% 本地 SQLite",
+        "04 DeepWiki：代码库变维基，deepwiki-open 可自托管；图 vs 文档两条信息通道",
+        "05 Google CodeWiki 与国产力量：Gemini 长上下文 + 自动画图；ZRead（GLM-4.5 CLI）/ Qoder（IDE 内置）",
+        "06 产品矩阵与选型指南（六类定位 + 一句话选型）",
+        "07 范式判断 + 数据口径说明（2026-11-15 GitHub API 实测复核）"
       ],
-      "source": "github-trending",
+      "source": "github-trending + GitHub API 实测（2026-11-15）：Egonex-AI/Understand-Anything 92,604★ / colbymchenry/codegraph 77,600★ / AsyncFuncAI/deepwiki-open 18,420★ / ZreadAI/zread_cli 169★",
       "difficulty": "⭐⭐⭐",
-      "status": "selected",
+      "status": "published",
       "createdAt": "2026-05-27T00:10:00.000Z",
       "selectedAt": "2026-05-27T00:10:00.000Z",
-      "publishedAt": null
+      "publishedAt": "2026-11-15T00:40:00+08:00",
+      "wechatDraftMediaId": "ZcYQQnSQkYyxy87FVQTFQljijKQJ4TZdjdHk1WdKOlaRnseJRDzbNw8AJJoIznti",
+      "wechatDraftMediaIdHistory": [
+        "ZcYQQnSQkYyxy87FVQTFQhfa2cjSPfMWj_l_qgfD1wMLx7W9uy9ZHL24lgvZUPZ3"
+      ]
     },
     {
       "id": "topic-20260527-003",
@@ -1046,6 +1051,232 @@
       "selectedAt": "2026-11-09T19:31:00+08:00",
       "publishedAt": "2026-11-12T09:02:00+08:00",
       "wechatDraftMediaId": "ZcYQQnSQkYyxy87FVQTFQgDvZckr7YQ6DFjNkwUtvakyBz5ZhotMqeoi0XX2baj7"
+    },
+    {
+      "id": "topic-20260920-001",
+      "title": "一个内核，两个前门——GitHub 用 14.5 周把 Copilot runtime 换成 Rust",
+      "angle": "从 GitHub 官方工程复盘（Migrating the GitHub Copilot runtime to Rust, using Copilot，2026-09-16）切入。核心不是「Rust 比 TypeScript 快」，而是三件同时发生的位移：重构的成本结构变了（14.5 周 / 128 PR / 832,378 行 Rust，大部分代码由 Agent 写）、人的角色上移（31,247 条 user 消息里亲手敲的只有约 2,600 条）、agent loop 从产品特性变成基础设施（Copilot CLI/App/VS Code/VS/云 Agent/Code Review/Cowork/Studio/Office 全系列共用同一 runtime）。四个维度：架构（runtime 纯库 + napi 门 + 19 个导出函数的 C ABI 门 + 六语言 SDK 共用一条双向 JSON-RPC，364 条调度路由）、能力清单、范式演进（2021 代码补全 → 2023 Chat → 2024-25 各写一套 → 2026 收敛成共享 runtime → 原地原子换芯）、实战六种玩法（child session vs subagent、聊天会话当互斥锁、Agent 自己送绿 PR、多模型交叉评审、会话日志变评测集、96.22% 缓存命中率）。附四条架构级复盘与 Rust 编译器作用的证伪（8,678 条错误里真正的所有权借用错误只占 1.7%）。",
+      "outline": [
+        "01 位移发生在哪：成本结构变了 / 人的角色上移 / agent loop 变成基础设施",
+        "02 重写前：三层纠缠——CLI 与 runtime 揉在一起，SDK 反向叠在 CLI 上，每方背 100MB Node/V8",
+        "03 重写后：一个内核两扇门——纯库 + napi 门 + 19 导出函数的 C ABI 门，六语言 SDK 一条双向 JSON-RPC（364 条路由）",
+        "04 它提供了什么：内核 / 扩展点 / 调度与工程化三块，以及撑着全系列产品的同一个 runtime",
+        "05 范式演进：2021 代码补全 → 2023 Chat → 2024-25 各写一套 → 2026 共享 runtime → 2026 5-8 月原地换芯",
+        "06 实战六种玩法：child session vs subagent、聊天会话当互斥锁、Agent 送绿 PR、多模型交叉评审、会话日志变评测集、缓存命中率 96.22%",
+        "07 踩过的坑与四条架构级复盘 + 「Rust 帮 AI 兜底」被数据证伪"
+      ],
+      "source": "GitHub Blog《Migrating the GitHub Copilot runtime to Rust, using Copilot》2026-09-16 + github/copilot-sdk 仓库（MIT）与 docs/ 能力文档树；数据均出自官方原文，行数统计截至 2026-08-21",
+      "difficulty": "⭐⭐⭐",
+      "status": "published",
+      "createdAt": "2026-09-20T00:57:00+08:00",
+      "selectedAt": "2026-09-20T00:57:00+08:00",
+      "publishedAt": "2026-11-14T17:14:34+08:00",
+      "wechatDraftMediaId": "ZcYQQnSQkYyxy87FVQTFQhEPPx8sGGFX9monLSNrzcMgUthfxFA7kE1W0Z-5xnkn",
+      "wechatDraftMediaIdHistory": [
+        "ZcYQQnSQkYyxy87FVQTFQq9jAZttKnN0hUTDekco2Jn8fs4pBgq5V0e5_04_3cLt"
+      ]
+    },
+    {
+      "id": "topic-20261114-001",
+      "title": "下一个超级 App 只属于你一个人——DeepSeek 开放三部曲与客户端架构拆解",
+      "angle": "从 2026-11-13 DeepSeek 开放全家桶应用 API + 开源 chat-demo 切入。核心不是「又能套壳」，而是把时间线拉长三个月后能看清的那条路线图：插件化(dsh Harness, 2026-08-13) → 接口开放 → 客户端开放 → 自主代理(dsh-superagent, 2026-10-31, MIT)。DeepSeek 没有把自家产品从里到外整个拆开放出去：先开放运行时，再开放自主代理，最后开放能力接口与产品外壳。三个可核验的判断：① 纯前端无后端的 chat-demo（API Key 存 localStorage、会话与附件存 IndexedDB）意味着「复刻官方 App」的边际成本接近零，官方 App 不再独特；② 能力从「卖 Token」变成「卖能力栈」（搜索/抓取/OCR/ASR/TTS 全部按次计价，与 token 费叠加）；③ 押注 Agent 时代的「操作系统」——Harness(运行时)+ Super-agent(自主代理)+ 全家桶 API(能力)+ chat-demo(外壳)。落点是崔添翼那句「下一个超级 App 只属于你一个人」：当做一个自己的 App 的成本降到一次 git clone 加一条 curl，超级 App 的定义就从「服务十几亿人」变成「只属于你一个人」。",
+      "outline": [
+        "01 时间线：这不是三次孤立发布（插件化 08-13 / 自主化 10-31 / 接口+客户端开放 11-13）",
+        "02 第一层 接口开放：四类能力分层（模型推理/对话扩展服务端工具/独立工具 API/安全合规）+ 按次计价的定价表",
+        "03 第二层 客户端开放：chat-demo 四层架构（表现层/服务层/接口层）+ 一次对话的活动流（联网由模型判断、深度思考是循环、引用是一等公民、多轮原样回传、安全硬闸门）",
+        "04 第三层 Super-agent：Source/Trigger/Eval/Decision/Policy/Mandate/Ticket/Assignment/Executor/Report 十个概念撑起的自主闭环，accept mode 从 observe 起步",
+        "05 战略判断：护城河从 App 换成生态，押注 Agent 时代的操作系统",
+        "06 手搓路径：一条 curl 跑通联网+深度思考 → 独立工具 Search/Fetch → 跑通 chat-demo → OCR+ASR+TTS 语音学习助手 → 搭 Super-agent，附避坑清单（计费/限速/多轮回传/续写限制/拒答处理/合规）"
+      ],
+      "source": "DeepSeek 全家桶应用 API 发布公告（2026-11-13）+ deepseek-ai/chat-demo + deepseek-ai/dsh-superagent-prototype + DeepSeek 官方 API 文档（api-docs.deepseek.com）",
+      "difficulty": "⭐⭐",
+      "status": "published",
+      "createdAt": "2026-11-14T17:13:00+08:00",
+      "selectedAt": "2026-11-14T17:13:00+08:00",
+      "publishedAt": "2026-11-14T17:35:00+08:00",
+      "wechatDraftMediaId": "ZcYQQnSQkYyxy87FVQTFQrdP-S1w1RHiRPYsTzlXplduTmQS8Ff06XpSXQds5lcn"
+    },
+    {
+      "id": "topic-20261115-001",
+      "title": "Grok Bot 开源替代：创造属于自己的 AI 打工团队——Rakazo 架构与时序拆解",
+      "angle": "开源自托管的 Grok Bot 替代品 Rakazo（★8.4k / Apache-2.0 / v0.11.0）。核心矛盾：Grok Bot 真能自己开浏览器登账号把活干完，但它在别人服务器上、用别人额度、数据也在别人手里；Rakazo 的差异化是「Choose your own model and sandbox」——模型自选、沙箱自选、跑在自己机器上。六个能力闭环：每 bot 一台电脑（浏览器/终端/文件/桌面）、bot 群聊协作、Routines 作息（定时/看变化/webhook/git/邮件五种触发）、Pages 交付物（同一张页反复编辑，routine 持续刷新）、数千个真实可登录的应用集成、语音来电。架构：monorepo 四端（web/api/worker/desktop/mobile）+ packages 分层 + Hono/oRPC 共享类型契约（非 REST，改字段前端编译报错）+ PostgreSQL 双角色 rakazo_app/owner + RLS 行级安全 + 可插拔 SandboxProvider（Docker/e2b/novita/daytona/createos/boat/boxd/instabox/railway）+ 有状态 computer（停机存 home、启动恢复，登录态跨沙箱存活）+ Graphile Worker 免 Redis + 秘密分层。**时序拆解（新增第五章）**：一次 bot 干活的 10 个时点 T0→T9 —— 触发（五种触发器）/ 排队取模型（Graphile Worker 跑在 Postgres 上，Pi 在 API/worker 进程内跑不装进沙箱）/ 权限判定（Ask·Auto·Never ask 三档 + 一份「永远要问」清单）/ **降权三时机**（读过外部内容后、暂停恢复后、非你发起的运行——谁启动它决定它一开始多大权限）/ 唤醒与接管（computer 需要时才开机，Take control 与 Needs you 两种人介入）/ 沉淀（MEMORY.md 一行一事实、覆写而非追加、4 KB 上限）/ 交付（Pages 同一张页反复编辑）/ 协作（没人 @ 第一个 bot 应答、@Name 唤醒、bot 间私聊）/ 编队（Team 共享 vs Private 独立）。落点：常驻 AI 同事第一件要解决的事不是能干什么，是在哪些时刻必须停下来问你。",
+      "outline": [
+        "01 门面：GitHub 首页逐块读（About 两句话、topics 暴露 electron+expo+docker、目录即架构、三语 README、3,672 次提交的日更节奏）",
+        "02 一句话讲清它是什么：persistent AI teammates with their own memory, routines, apps, and computer",
+        "03 拆产品：六个咬合的能力闭环",
+        "04 拆架构：monorepo 四端 + oRPC + 双角色 RLS + 可插拔沙箱 + 有状态 computer + Graphile Worker + 秘密分层",
+        "05 拆时序：一次 bot 干活的 10 个时点（含权限降权三时机与 Team/Private 编队）",
+        "06 装起来：自己手搓的四条路（镜像一键 / VPS 常驻 / 源码开发 / 让 agent 替你装）",
+        "07 几个产品级细节",
+        "08 适合谁 + 与 Grok Bot 的三条真实差别（所有权 / 模型自由 / 成本结构）",
+        "09 上手建议"
+      ],
+      "source": "GitHub elie222/rakazo（Apache-2.0，main 分支 2026-11 快照）+ rakazo.com 官网 + 仓库 README 与 docs/ 中文自托管文档",
+      "difficulty": "⭐⭐",
+      "status": "published",
+      "createdAt": "2026-11-15T00:33:00+08:00",
+      "selectedAt": "2026-11-15T00:33:00+08:00",
+      "publishedAt": "2026-11-15T10:53:00+08:00",
+      "wechatDraftMediaId": "ZcYQQnSQkYyxy87FVQTFQlIhHFRipXNOhFexh_w6kIv3Kzm4OLdHJtBVNjlP2U70",
+      "wechatDraftMediaIdHistory": [
+        "ZcYQQnSQkYyxy87FVQTFQtXw1qCFyLn0_zdafGYB9rzgM755oGVyx58fiHzc9e3e",
+        "ZcYQQnSQkYyxy87FVQTFQi5kamXqtRoz8uEZiYrOfornrEX3ahb4Gk7wp5Aw_Zf2",
+        "ZcYQQnSQkYyxy87FVQTFQlIhHFRipXNOhFexh_w6kIv3Kzm4OLdHJtBVNjlP2U70"
+      ],
+      "publishedMediaId": "ZcYQQnSQkYyxy87FVQTFQlIhHFRipXNOhFexh_w6kIv3Kzm4OLdHJtBVNjlP2U70",
+      "duplicateDraftMediaId": null,
+      "duplicateNote": "2026-11-15 11:57 因误判「v2 被删」而重推的同内容副本，已于 22:5x 主动删除 （v2 已于 10:53 发布，副本留着有二次发布风险）",
+      "readData": {
+        "publishedAt": "2026-11-15 10:53",
+        "views": 92,
+        "comments": 2,
+        "likes": 1,
+        "shares": 10,
+        "favorites": 0,
+        "note": "截图实测；后台提示「已自动将文章生成为贴图草稿」"
+      },
+      "duplicateDraftDeletedAt": "2026-11-15T22:55:00+08:00"
+    },
+    {
+      "id": "topic-20261115-002",
+      "title": "500 万周活五个月没涨——Codex 不再只是编程工具，是你电脑里的第二个操作者",
+      "angle": "从 Codex 每周 500 万活跃用户切入。核心反直觉点：这个数字五个月没动，但同期 OpenAI 官方报告给出更值得看的结构——非开发者（分析师/营销/运营/设计/研究/投资/银行业务）已占 Codex 用户 20%，增速是开发者的 3 倍多，自 2 月桌面端推出以来总量涨 6 倍，较今年早些时候增长 400%。所以「500 万没涨」不是停滞，是「谁在用」正在换血。往下拆三层：① 入口变了——Free/Go/Plus/Pro/Business/Edu/Enterprise 七档套餐，但 app/CLI/IDE extension/web 四个入口全塞进 ChatGPT 账号体系，桌面端 macOS+Windows 双平台（Windows 需 v26.527+），7 月还取消了 Plus/Pro 的 5 小时上限；② Computer Use 是真正的边界变化——从开发环境内（读 repo/改文件/跑命令）→ 浏览器与应用（跨应用执行）→ 设备层（看屏幕+点击界面），而 macOS 需屏幕录制+辅助功能两项系统权限、Windows 首次运行弹权限提示，截图是整块屏幕不只是它自己开的窗口；③ 真正的问题是谁来 review——ChatGPT 周活超 10 亿、Codex 500 万，每 200 个周活里只有 1 人用 Codex，基数差两个数量级意味着面对的是一小撮高强度用户，review 成本被推到最高；加上 Sites in Codex（Business/Enterprise 把 Sites 当插件、部署内部 web app、Sign in with ChatGPT 控访问）与六款角色专属插件（62 款应用 + 110 项技能，Zapier 与 NVIDIA 在用——两个都不是软件公司）。落点：编程正在从职业技能变成被 agent 包装起来的基础能力；AI Native Coder 的核心能力不是最会用 AI 写代码，而是最会给 AI 设边界。",
+      "outline": [
+        "开头：500 万 weekly users 这个数字，以及「不只是给程序员」这句话",
+        "五个月没涨的钩子：数字卡住了，但同期 20% / 3 倍 / 6 倍 / 400% 四个结构变化",
+        "01 入口变了：七档套餐、四个入口、桌面端双平台与权限对话框",
+        "02 Computer Use 是真正的边界变化：三层能力边界与系统权限",
+        "03 为什么说「不只是程序员」：自然语言变软件、Sites 与六款角色插件、Zapier/NVIDIA 案例",
+        "04 真正的问题：谁来 review——1/200 的基数对比与 review 成本",
+        "05 终点在哪：三个阶段、编程从职业技能到基础能力、AI Native Coder 的核心是设边界",
+        "数据口径段（2026-11-15 复核）"
+      ],
+      "source": "OpenAI 官方发布（知识工作的新纪元 / Codex 全面赋能各类角色 / 收购 Ona）+ openai.com/codex/for-work + 财经 2026-06-05 报道（2026-11-15 复核）",
+      "difficulty": "⭐⭐⭐",
+      "status": "published",
+      "createdAt": "2026-06-04T00:00:00+08:00",
+      "selectedAt": "2026-06-04T00:00:00+08:00",
+      "publishedAt": "2026-11-15T11:05:00+08:00",
+      "wechatDraftMediaId": "ZcYQQnSQkYyxy87FVQTFQlNV2EKr-XcQG-ESATzsC75G7QkKNEeWRKJi1_6pH3e1"
+    },
+    {
+      "id": "topic-20261118-001",
+      "title": "从单 Agent 循环到可审计的执行平面——6 个 Agent Harness 开源项目拆解",
+      "angle": "移动端架构师视角 · 第 6 期周报 · 2026-11-18。核心范式判断：**Harness 不是提示词循环，而是一套「执行平面」**，必须回答五件事：能做什么（权限）、凭什么信（证据）、出事怎么退（沙箱）、断了怎么接（看板/恢复）、做到哪一步了（状态）。6 个项目各占一块：0security 给证据链+预算、LightAgent 给可恢复轻内核、agentes.chat 给审批与预算、terminal-vm 给隔离电脑、Agent Relay 给看板与续跑、DeerFlow 给长周期编排。次级判断：① 多 Agent 的瓶颈不是聪明，是交接协议与验收边界（4/6 项目都在写「谁负责、做到哪、谁来验」的协议）；② 端侧优先抄三样：轻内核 + 持久任务态 + 审批网关；③ 最有分量的反直觉点——agentes.chat 明写「Router 永远不授予任何权限」，比任何功能都更接近生产答案。**本期是「核实型周报」**：原文 6 个「项目地址」里 5 个是错的（组织页或根本不存在），6 张 ASCII 架构图里 5 张的组件名在 README 里查无实据 → 全部按 README 原文重写。 **【11-18 改稿·图形化】** 原 6 段 ASCII 架构切片全部改成**自绘 SVG 架构图**（6 张，每个项目一张），并给每个项目加了一张 **GitHub 仓库主页实截**（6 张）——正文从 37460 → 29691 字符，ASCII 代码块清零、图从 0 → 12 张。图的内容全部来自各仓库 README 原文（不是凭印象画的），风格沿用本系列自绘图（白底 / 蓝橙紫 / 圆角卡片 / 底部「判断」条）。**GitHub 主页截图在本机被限流**：github.com 主站网页路径本机不可达（DNS 那个 IP 超时，换边缘 IP + Chromium --host-resolver-rules 才通；opengraph.githubassets.com 也会 429），最终用**第三方截图服务 microlink** 拿下最后一张。",
+      "outline": [
+        "00 导语：范式判断（单 Agent 循环 → 可审计的执行平面）+ 五件套预告",
+        "01 0security（0sec-labs ★1441 Apache-2.0 v0.38.0）：常驻安全 Agent；Evidence first；find→evidence→reproduce→patch→validate 链路；cost-ceiling + budget 双闸；能用 prompt injection 测 AI Agent 自身",
+        "02 LightAgent v1.0.0（wanxingai ★1248 Apache-2.0）：LightSwarm/LightFlow/LightDAG 三件套；不依赖 LangChain/LlamaIndex；可选事件溯源运行时（durable Session/异步/policy/approvals）+ checkpoint 续跑；MCP 三传输",
+        "03 agentes.chat（agentes-chat ★1682 AGPL-3.0，9 天 1.6k 星）：Agent 是 workspace 正式成员（role/model/月预算/owner）；Router 挑人最多 4 个应答且永不授权；敏感动作等 owner 审批；自带电脑+真浏览器；仅依赖 Postgres，10 分钟 Tailscale+HTTPS",
+        "04 DeerFlow（bytedance ★85451 MIT，2026-02-28 v2 登顶 Trending #1）：2.0 完全重写；Lead Planner→SubAgents→Sandbox→Skills；长期 Memory；会话目标/上下文压缩/证据式决策；⚠ Gateway admin ≡ 主机代码执行权（README 顶格警告）",
+        "05 terminal-vm（superkaliiii ★0 MIT，2026-11-11 首次推送）：一文件给 Agent 一台隔离电脑；MCP 统一八件套工具；QEMU/Apple Virtualization；宿主桌面零污染+只读 VNC；⚠ macOS 尚未真机测试；macOS 路径转交 govijr/terminal-mac ★2835",
+        "06 Agent Relay（GumbyEnder ★40 MIT v0.3.0）：一引擎两产品（Dev Boards/BeeZilla，BZ_BRAND 换皮）；Agent 五个动词 poll→claim→heartbeat→escalate→deliver；原子 claim 冲突返 409；/api/agent 纯 HTTP 免浏览器登录；ark_… key 按 board 授权",
+        "07 范式小结：执行平面五件套 / 交接协议与验收边界 / 端侧抄三样",
+        "08 参考信息：6 个核实过的真身地址 + star 快照（2026-11-18）+ 来源信号"
+      ],
+      "source": "GitHub API + 各仓库 README 原文逐条核实（2026-11-18）；来源信号：aihot.news/daily 聚合 + GitHub Trending（2026-11-18 附近窗口）",
+      "difficulty": "⭐⭐⭐",
+      "status": "published",
+      "createdAt": "2026-11-18T08:45:40+08:00",
+      "selectedAt": "2026-11-18T08:45:40+08:00",
+      "publishedAt": "2026-11-26T09:41:10+08:00",
+      "wechatDraftMediaId": "ZcYQQnSQkYyxy87FVQTFQrZjPbd6GNvENoqret3zZ4ND6fmLtDtdiPb08PG_kfcM",
+      "verifiedRepos": [
+        "0sec-labs/0security ★1441 Apache-2.0 TypeScript v0.38.0",
+        "wanxingai/LightAgent ★1248 Apache-2.0 Python v1.0.0 (2026-11-15)",
+        "agentes-chat/agentes-chat ★1682 AGPL-3.0 TypeScript (2026-11-09 建仓)",
+        "bytedance/deer-flow ★85451 MIT Python (2026-02-28 Trending #1)",
+        "superkaliiii/terminal-vm ★0 MIT Python (2026-11-11 首次推送)",
+        "GumbyEnder/agent-relay ★40 MIT TypeScript v0.3.0"
+      ],
+      "correctedFromSource": "原文 6 个项目地址 5 个错（github.com/0security、lightagent、agentes-chat、terminalmac、agent-relay 均非该项目的仓库地址）；6 张 ASCII 架构图 5 张组件名 README 查无实据，已全部按 README 重写",
+      "figures": {
+        "count": 12,
+        "architectureSvg": [
+          "fig1_0security",
+          "fig2_lightagent",
+          "fig3_agentes",
+          "fig4_deerflow",
+          "fig5_terminalvm",
+          "fig6_agentrelay"
+        ],
+        "githubHomepage": [
+          "0sec-labs/0security",
+          "wanxingai/LightAgent",
+          "agentes-chat/agentes-chat",
+          "bytedance/deer-flow",
+          "superkaliiii/terminal-vm",
+          "GumbyEnder/agent-relay"
+        ],
+        "layout": "每段顺序：标题 → meta（地址/星数/许可）→ 标签 → GitHub 主页截图 → 拆什么 → 架构切片 SVG 图 → 范式判断"
+      },
+      "readData": {
+        "publishedAt": null,
+        "views": null,
+        "comments": null,
+        "likes": null,
+        "shares": null,
+        "favorites": null,
+        "note": "待补。与 2026-11-15 Rakazo（topic-20261115-001）一致，读数需后台截图录入；或等本号开通「数据分析」权限后用 datacube 接口回抓。"
+      },
+      "publishedAtSource": "user-confirmed",
+      "publishedAtNote": "用户 11-26 确认已发布。本账号未开通「图文发布/数据分析」权限：freepublish/batchget、datacube/getarticlesummary、getarticletotal、getuserread 全部返回 48001 api unauthorized；后台「已发表内容」页需登录态；且本篇由用户在后台手动发布，我方未调用 publish_draft，无 publish_id 可查。故精确发布时刻与阅读数据均无法经 API 取证。",
+      "verificationState": {
+        "draftGone": "media_id 返回 40007 invalid media_id，且已不在 list_drafts 中 → 确已发布",
+        "emptyDraftAlsoGone": "11-18 箱内那个 08:47 空标题草稿也已不在箱中（应为用户清理，非发布）",
+        "publicIndex": "未在公开搜索侧索引到本文（搜出的均为其他 Harness 文章）"
+      }
+    },
+    {
+      "id": "topic-20261126-001",
+      "title": "一个 App 是怎么被“冻死”的——Android 11→17 冻结机制全链路拆解",
+      "angle": "用户理解的「清后台」与内核对进程的理解是两套东西：Android 11 引入的 Cached App Freezer 让后台缓存进程一秒 CPU 都不给，一字节内存都不还。核心矛盾：它省的是电，代价是「点开秒回但堆一点没缩」这种既不是活的也不是死的中间态。六个版本把默认冻结延迟从 10 分钟压到 10 秒（Android 14），这不是优化而是分水岭——10 秒意味着切走 App 回三条微信接个电话就可能触发冻结，机制从「省电补丁」变成「基础设施」。全文下探到 CachedAppOptimizer 三道门（use_freezer / 冻结前 10 秒防抖 / do_freezer_trap）、cgroup freezer 抽象层、A16 激进模式赌 600 的 adj 线、A17 直接杀内存。落点：冻结是一套只有内核层能落地的机制，App 层的任何「保活」技巧都是在跟调度器抢时间。",
+      "outline": [
+        "01 六年，从 10 分钟到 10 秒（各版本默认冻结延迟与核心改动对照表）",
+        "02 冻结到底动了什么（adj ≥ 900 才冻、10 秒防抖、cgroup.freeze 的 1/0）",
+        "03 初始化：三道门都过了才允许冻（use_freezer / freeze_debounce_timeout / do_freezer_trap 三个旗标）",
+        "04 触发：adj 是唯一的总开关，10 秒是缓冲垫",
+        "05 先冻 Binder，再冻进程（Binder 冻结闸门与三层退避：除数 4 / 随机偏移 ±500ms / 阈值 1000ms）",
+        "06 cgroup 抽象层：AOSP 给的不是策略，是插槽",
+        "07 内核：六步，最后落在一个 schedule()（JOBCTL_TRAP_FREEZE → TIF_SIGPENDING → do_freezer_trap）",
+        "08 解冻：十条路，没有一条是「定时」（UNFREEZE_REASON_* 系列）",
+        "09 原生的四个不体面",
+        "10 Android 16 的激进模式，赌的是一条 600 的线（HOME_APP_ADJ）",
+        "11 Android 17：冻结之外，系统开始直接杀内存（MemoryLimiter / AnonSwap，无常规崩溃堆栈）",
+        "12 给工程师的检查清单（三个反直觉的结论）",
+        "13 收尾 + 数据口径（源码符号逐条对照 AOSP android16-release 分支与内核源码）"
+      ],
+      "difficulty": "⭐⭐⭐⭐",
+      "source": "用户外来稿（Android16_冻结机制_公众号版(1).html）+ AOSP 源码核对：frameworks/base android16-release 分支的 CachedAppOptimizer / ProcessList / ActivityManagerService，与 common/android/cgroup 冻结子系统、内核 do_freezer_trap 实现",
+      "createdAt": "2026-11-26T20:01:00+08:00",
+      "selectedAt": "2026-11-26T20:01:00+08:00",
+      "publishedAt": "2026-11-26T22:52:00+08:00",
+      "status": "published",
+      "wechatDraftMediaId": "ZcYQQnSQkYyxy87FVQTFQicU9uVBe1P-o96wAwtxXhBvUcSxox1x8RUCEQfT31vT",
+      "publishedAtSource": "user-confirmed",
+      "publishedAtNote": "用户 11-27 00:30 确认已发表。本号未开通「图文发布/数据分析」权限：freepublish/batchget、freepublish/get、datacube/getarticlesummary 全部返回 48001 api unauthorized；后台「已发表内容」页需登录态；且本篇由用户在后台手动发表，我方未调用 publish_draft，无 publish_id 可查。时间取值：该草稿 11-26 22:29 仍在草稿箱（最后一次改稿），22:52 核查时已不在箱内、media_id 回 40007，故实际发表落在 22:29–22:52 区间，此处取区间上界作保守值。精确时刻与阅读数据均无法经 API 取证。",
+      "verificationState": {
+        "draftGone": "media_id ZcYQQnSQkYyxy87FVQTFQicU9uVBe1P-o96wAwtxXhBvUcSxox1x8RUCEQfT31vT 回 40007 invalid media_id，且已不在 list_drafts 中 → 该草稿已离开草稿箱；用户已确认发表",
+        "aospVerified": "源码符号逐条对照 AOSP android16-release 分支与内核源码核对（2026-11-26）：CACHED_APP_MIN_ADJ=900 / HOME_APP_ADJ=600 / FREEZER_DEBOUNCE_TIMEOUT=10_000ms / KEY_FREEZER_BINDER_ENABLED 默认 true 且与内核能力是两回事（第一档归因曾据此修正）；退避三行 timeout=getLastUsedTimeout()/divisor → offset=random(-500,+500) → timeout=max(timeout+offset,1000)",
+        "caveats": [
+          "激进模式的 aconfig 旗标名取自原始素材，AOSP 公开镜像未收录 aconfig 声明目录，该名称未能二次核到",
+          "Android 14 的三个百分比出自 Google 官方博客原文",
+          "Android 17 一节依据官方行为变更文档"
+        ]
+      },
+      "figures": {
+        "count": 3,
+        "note": "三张架构/时序图均为本号自绘（SVG→Playwright 截图），组件名与常量取自 AOSP 源码，非示意图臆造"
+      },
+      "readData": {
+        "publishedAt": null,
+        "views": null,
+        "comments": null,
+        "likes": null,
+        "shares": null,
+        "favorites": null,
+        "note": "待补。本号无 datacube 权限（48001），读数需后台截图录入。"
+      }
     }
   ]
 }
