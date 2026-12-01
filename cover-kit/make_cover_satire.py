@@ -58,11 +58,18 @@ FB = "/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc"
 FR = "/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc"
 
 X0 = 88
-Y_MARKS, Y_T1, Y_T2 = 132, 166, 242
-Y_S1, Y_S2 = 344, 386
-Y_RULE, Y_FOOT = 468, 490
+# 文字块内部相对偏移（块顶部 = 0），整块再垂直居中
+OFF_MARKS, OFF_T1, OFF_T2 = 0, 34, 110
+OFF_S1, OFF_S2 = 212, 254
+OFF_RULE, OFF_FOOT = 336, 358
 F_TITLE, F_SUB, F_FOOT = 58, 26, 23
 F_LABEL = 28
+
+
+def line_h(f):
+    """字体行高（ascent + descent），用于真垂直居中。"""
+    a, dsc = f.getmetrics()
+    return a + dsc
 
 
 def font(path, size, index=2):
@@ -89,10 +96,17 @@ def content_square(path, pad_ratio=0.06, dark=200, min_px=3):
     return im.crop((round(left), round(top), round(left + side), round(top + side)))
 
 
-def build_cover(art_path, label, t1, t2, s1, s2, footer, out_png):
+def build_cover(art_path, label, t1, t2, s1, s2, footer, out_png, art_zoom=1.0):
     canvas = Image.new("RGB", (W, H), (255, 255, 255))
 
-    art = content_square(art_path).resize((H, H), Image.LANCZOS)
+    art = content_square(art_path)
+    if abs(art_zoom - 1.0) > 1e-6:
+        n = int(round(H * art_zoom))
+        art = art.resize((n, n), Image.LANCZOS)
+        off = (n - H) // 2
+        art = art.crop((off, off, off + H, off + H))
+    else:
+        art = art.resize((H, H), Image.LANCZOS)
     canvas.paste(art, (ART_X, ART_Y))
 
     d = ImageDraw.Draw(canvas)
@@ -108,25 +122,37 @@ def build_cover(art_path, label, t1, t2, s1, s2, footer, out_png):
                             radius=10, fill=ORANGE)
         d.text((bx + pad_x, by + pad_y), label, font=f_label, fill=(255, 255, 255))
 
-    # 左文区
+    # 左文区：整块垂直居中
+    ft = font(FB, F_TITLE)
+    fs = font(FR, F_SUB)
+    ff = font(FR, F_FOOT)
+    block_h = OFF_FOOT + line_h(ff)
+    top = (H - block_h) / 2
+    Y_MARKS = top + OFF_MARKS
+    Y_T1 = top + OFF_T1
+    Y_T2 = top + OFF_T2
+    Y_S1 = top + OFF_S1
+    Y_S2 = top + OFF_S2
+    Y_RULE = top + OFF_RULE
+    Y_FOOT = top + OFF_FOOT
+
     d.rectangle([X0, Y_MARKS, X0 + 52, Y_MARKS + 8], fill=BLUE)
     d.rectangle([X0 + 60, Y_MARKS, X0 + 88, Y_MARKS + 8], fill=ORANGE)
 
-    ft = font(FB, F_TITLE)
     d.text((X0, Y_T1), t1, font=ft, fill=INK)
     d.text((X0, Y_T2), t2, font=ft, fill=INK)
 
-    fs = font(FR, F_SUB)
     d.text((X0, Y_S1), s1, font=fs, fill=GREY)
     d.text((X0, Y_S2), s2, font=fs, fill=GREY)
 
     d.line([(X0, Y_RULE), (X0 + 220, Y_RULE)], fill=ORANGE, width=4)
     if footer:
-        d.text((X0, Y_FOOT), footer, font=font(FR, F_FOOT), fill=FAINT)
+        d.text((X0, Y_FOOT), footer, font=ff, fill=FAINT)
 
     canvas.save(out_png)
     jpg = os.path.splitext(out_png)[0] + ".jpg"
     canvas.save(jpg, quality=95)
+    print(f"文字块 {block_h:.0f}px → top {top:.0f}（垂直居中）")
     print("saved", out_png, jpg, canvas.size)
     return out_png
 
@@ -142,6 +168,8 @@ def main():
     ap.add_argument("--sub", nargs=2, default=["Copilot Agent Runtime",
                                                "43 万行 TypeScript → 83 万行 Rust"])
     ap.add_argument("--footer", default="14.5 周 · 128 个 PR · 原地换芯")
+    ap.add_argument("--art-zoom", type=float, default=1.0,
+                    help="右图放大倍率（>1 主体更大，中心裁切）")
     ap.add_argument("--out", required=True)
     args = ap.parse_args()
 
@@ -154,7 +182,8 @@ def main():
 
     build_cover(art, args.label, args.title[0], args.title[1],
                 args.sub[0], args.sub[1], args.footer,
-                args.out if os.path.isabs(args.out) else os.path.join(BASE, args.out))
+                args.out if os.path.isabs(args.out) else os.path.join(BASE, args.out),
+                art_zoom=args.art_zoom)
 
 
 if __name__ == "__main__":
