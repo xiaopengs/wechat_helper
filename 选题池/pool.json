@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updatedAt": "2026-11-26T16:35:00.000000Z",
+  "updatedAt": "2026-12-01T05:58:00.000000Z",
   "topics": [
     {
       "id": "topic-20260906-001",
@@ -1277,6 +1277,103 @@
         "favorites": null,
         "note": "待补。本号无 datacube 权限（48001），读数需后台截图录入。"
       }
+    },
+    {
+      "id": "topic-20261126-002",
+      "title": "Magpie 拆解与到 Antigravity 的路由",
+      "angle": "Magpie 的核心不是代理，是账户与协议的解耦层：把四种 API 方言翻译成一套统一接口（协议翻译是干净的活），再把各家订阅的额度接到同一个池子里（订阅接管是脏的活）。它的边界也写得很清楚——Antigravity 因 Google 收紧反代已被官方摘掉内置插件，只能退到 agy CLI 的官方 ACP 路径；而它自己在社区插件与伪终端之间仍走钢丝。全文拆到四层结构、协议翻译、路由与故障切换、订阅桥、配置改写、密钥遮蔽六层，把「订阅额度能不能被当 API 用」这件事摊开。",
+      "outline": [
+        "01 一个具体的麻烦（同一个 agent 想用多家订阅的额度）",
+        "02 先把 Antigravity 接进来，跑一遍（先看它怎么工作，再谈它的边界）",
+        "03 Magpie 做什么（账户池 + 协议翻译两件事）",
+        "04 四层结构（网关 / 路由 / 协议 / 账户）",
+        "05 协议翻译（OpenAI / Anthropic / Gemini / ACP 四种方言的收敛点）",
+        "06 路由与故障切换（额度耗尽时下一家接棒）",
+        "07 订阅桥（伪终端驱动真实 CLI 的脏活）",
+        "08 配置改写（把订阅伪装成 API 端点要改哪些字段）",
+        "09 密钥遮蔽（密钥不出本地的那一层）",
+        "10 Antigravity：一条正在被收紧的边界（官方移除内置插件后怎么办）",
+        "11 Magpie 自己的边界（它也有被封的风险）",
+        "12 一个判断（哪些值得抄，哪些别抄）"
+      ],
+      "difficulty": "⭐⭐⭐⭐",
+      "figures": {
+        "count": 7,
+        "note": "七张架构/时序图均由本号自绘（make_diagrams.py 出 SVG → Playwright 截图，2480px 宽），组件名与路径取自 yetone/magpie 仓库结构，非示意图臆造"
+      },
+      "source": "用户外来稿（magpie-技术拆解-公众号版_1---5011a6f2….html）+ yetone/magpie 仓库 README 与官方公告核对（2026-11-26/27）：Magpie 本体定位为本地网关（127.0.0.1:3425）；内置 Antigravity 插件已被官方移除、社区改走 opencode-agy-cli-auth / 官方 agy CLI ACP 路径",
+      "status": "published",
+      "createdAt": "2026-11-26T21:00:00+08:00",
+      "selectedAt": "2026-11-26T21:00:00+08:00",
+      "publishedAt": "2026-11-27",
+      "publishedAtSource": "inferred-draft-gone",
+      "publishedAtNote": "无用户口述确认，按草稿消失推断已发表。证据：media_id ZcYQQnSQkYyxy87FVQTFQrzolEo1Ezd3RFrwcvZZvOupCANKo8mQqB6z7fzt7gjz 回 40007 invalid media_id，且已不在 list_drafts 中；同批确认仍在箱内的 newspic 探活成功 ⇒ 不是端点故障。时间窗：11-27 00:56（最后一次改标题，仍在箱内）→ 11-30 01:08 核查时已消失。旁证（弱）：11-27 是 11-18～12-01 间仅有的两个无日更 newspic 之一（另一个 11-20 与本篇无关），与该日常档位被长文占用的情形相符，但不能单独作证。本号无 freepublish/datacube 权限（48001），精确发表时刻无法经 API 取证；用户如告知实际时间可修正。",
+      "readData": {
+        "publishedAt": null,
+        "views": null,
+        "comments": null,
+        "likes": null,
+        "shares": null,
+        "favorites": null,
+        "note": "待补。本号无 datacube 权限（48001），读数需后台截图录入。"
+      },
+      "verificationState": {
+        "draftGone": "media_id ZcYQQnSQkYyxy87FVQTFQrzolEo1Ezd3RFrwcvZZvOupCANKo8mQqB6z7fzt7gjz 回 40007 invalid media_id，且已不在 list_drafts 中 → 该草稿已离开草稿箱（与 android16 topic-20261126-001 用户确认发表后的同型签名）；本次无用户口述，按推断登记为 published，若实为删除请改回。",
+        "verified": "全文以用户外来稿为基础；11-27 另据 yetone/magpie README 与官方公告复核两点——Magpie 本体是本地网关（127.0.0.1:3425）；内置 Antigravity 插件已被官方移除（v0.1.4232 起）、社区改走官方 agy CLI ACP 路径（opencode-agy-cli-auth）。",
+        "caveats": [
+          "协议翻译的具体方言差异与订阅桥的伪终端实现细节未逐条回到 yetone/magpie 源码复核，稿内描述以外来稿与公开文档为准",
+          "Antigravity 封禁与账号处置的细节来自第三方报道，未获 Google 官方渠道二次确认"
+        ]
+      },
+      "wechatDraftMediaId": "ZcYQQnSQkYyxy87FVQTFQrzolEo1Ezd3RFrwcvZZvOupCANKo8mQqB6z7fzt7gjz"
+    },
+    {
+      "id": "topic-20261130-001",
+      "title": "3.3k Star 只用了 5 天：我把 nexu-io/opengame 拆到骨头",
+      "angle": "OpenGame 不是从零长出来的引擎，而是把 nexu-io/openmotion 的快照切成一条新产品线：仓库 11-25 上线，第一个提交却是 11-24 的 openmotion 快照，package.json 里 name 仍写着 openmotion。真正的价值在验收而不在生成——12 个可调用动作、5 道可断言闸门（50-tick 冒烟、三档仿真、真机试玩、封面截取、预告片）、1 份可交接工程目录，把「AI 写游戏」从灵感问题改成工程合同问题。全文拆七层架构、Remix 后磁盘落了什么、12 个工具接口、五道闸门、六大坑与 30 分钟上手路径。",
+      "outline": [
+        "01 ORIGIN 先看它从哪来：这不是一个从零长出来的项目（11-25 上线 vs 11-24 首个提交 = openmotion 快照）",
+        "02 它真正解决的，不是「生成」，是「验收」",
+        "03 七层架构：真正的枢纽是一个环境变量",
+        "04 按下 Remix 之后，磁盘上发生了什么",
+        "05 12 个工具，产品其实是接口",
+        "06 五道闸门：把「能玩」变成可断言",
+        "07 分发与变现：别把路线图当成已完成",
+        "08 六个必须先知道的坑",
+        "09 上手：30 分钟最小路径",
+        "10 评分与结论"
+      ],
+      "difficulty": "⭐⭐⭐⭐",
+      "figures": {
+        "count": 20,
+        "note": "4 张手绘架构图来自外来稿内联 SVG（本号栅格化为 PNG，微信正文不渲染内联 SVG；原内联 4 处），16 张为仓库原图素材（docs/readme、docs/architecture 等）"
+      },
+      "source": "用户外来稿（article_1---235e5c98….html）+ nexu-io/opengame 仓库 main 分支核对（2026-11-29/30 快照）：3,331★ / 510 fork / 146 提交 / 541 open issue / 4,917 文件 / 161 分支 / 33 tag；package.json 首行 name=openmotion；首个提交 11-24「Initialize OpenGame from the OpenMotion next snapshot」；12 个 openmotion_game_* 工具；MAX_PUBLISH_FILES=500；docs 中 24 小时更新窗口；22 个本地 Agent（架构文档口径 29 client definitions）",
+      "status": "published",
+      "createdAt": "2026-11-29T22:00:00+08:00",
+      "selectedAt": "2026-11-29T22:00:00+08:00",
+      "publishedAt": "2026-11-30",
+      "publishedAtSource": "inferred-draft-gone",
+      "publishedAtNote": "无用户口述确认，按草稿消失推断已发表。证据：media_id ZcYQQnSQkYyxy87FVQTFQt8-ecJLAjyn0XhfX7rIS5UOxv_aXeJqjkHiPt74lEMI 回 40007 invalid media_id，且已不在 list_drafts 中；同批确认仍在箱内的 newspic 探活成功 ⇒ 不是端点故障。时间窗：11-30 01:08（最后一次换封面后仍可探活）→ 12-01 12:08 核查时已消失。11-30 与 12-01 两天均各自保有当日 newspic，无法据档位缺口定位具体日，故取推送当日作保守记法。精确发表时刻无法经 API 取证（freepublish/datacube 48001）；用户如告知实际时间可修正。",
+      "readData": {
+        "publishedAt": null,
+        "views": null,
+        "comments": null,
+        "likes": null,
+        "shares": null,
+        "favorites": null,
+        "note": "待补。本号无 datacube 权限（48001），读数需后台截图录入。"
+      },
+      "verificationState": {
+        "draftGone": "media_id ZcYQQnSQkYyxy87FVQTFQt8-ecJLAjyn0XhfX7rIS5UOxv_aXeJqjkHiPt74lEMI 回 40007 invalid media_id，且已不在 list_drafts 中 → 该草稿已离开草稿箱（与 android16 topic-20261126-001 用户确认发表后的同型签名）；本次无用户口述，按推断登记为 published，若实为删除请改回。",
+        "verified": "仓库事实逐条对照 nexu-io/opengame main 分支核对（2026-11-29/30 快照）：首个提交 2026-11-24「Initialize OpenGame from the OpenMotion next snapshot」(Source: nexu-io/openmotion@1c9ecaa)；package.json 首行 name=openmotion；12 个 openmotion_game_* 工具；MAX_PUBLISH_FILES=500；docs/opengame-setup.md 的 24 小时静默更新窗口；22 个本地 Agent 与架构文档 29 client definitions 的口径差；作者自绘 4 张架构图 + 16 张仓库原图。",
+        "caveats": [
+          "Star / Fork / 提交数为 11-30 快照，仓库仍在涨，引用时需注明取数时间",
+          "对外稿原有的「它被叫作 AI 时代的 Unity」等类比未作事实核查，属修辞不作论据",
+          "路线图与商业化一节依据作者公开说明，官方未承诺具体时间点"
+        ]
+      },
+      "wechatDraftMediaId": "ZcYQQnSQkYyxy87FVQTFQt8-ecJLAjyn0XhfX7rIS5UOxv_aXeJqjkHiPt74lEMI"
     }
   ]
 }
