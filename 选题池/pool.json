@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updatedAt": "2026-12-02T11:10:00.000000Z",
+  "updatedAt": "2026-12-02T11:30:00.000000Z",
   "topics": [
     {
       "id": "topic-20260906-001",
@@ -603,14 +603,16 @@
       ],
       "source": "github-trending + GitHub API 实测（2026-11-15）：Egonex-AI/Understand-Anything 92,604★ / colbymchenry/codegraph 77,600★ / AsyncFuncAI/deepwiki-open 18,420★ / ZreadAI/zread_cli 169★",
       "difficulty": "⭐⭐⭐",
-      "status": "published",
+      "status": "draft",
       "createdAt": "2026-05-27T00:10:00.000Z",
       "selectedAt": "2026-05-27T00:10:00.000Z",
-      "publishedAt": "2026-11-15T00:40:00+08:00",
+      "publishedAt": null,
       "wechatDraftMediaId": "ZcYQQnSQkYyxy87FVQTFQljijKQJ4TZdjdHk1WdKOlaRnseJRDzbNw8AJJoIznti",
       "wechatDraftMediaIdHistory": [
         "ZcYQQnSQkYyxy87FVQTFQhfa2cjSPfMWj_l_qgfD1wMLx7W9uy9ZHL24lgvZUPZ3"
-      ]
+      ],
+      "publishedAtSource": null,
+      "publishedAtNote": "【2026-12-02 依后台已发表列表更正：未发表】2026-12-02 用户提供公众号后台「已发表内容」列表截图（顶部横幅「你的创作权限已生成(11.09-11.15)」，底部「查看全部已发表内容」）。该列表按发表时间倒序连续排列，最新一条 2026/12/1 17:27、最旧一条 2026/11/14 11:36，中间无断层，故取为「近期已发表」窗口的权威证据（此前本号 freepublish/batchget、datacube 均 48001 无权限，无法经 API 取证）。读数按后台图标顺序读取：👁阅读、💬留言、👍点赞、↗分享、♡收藏；第 6 个铅笔图标读数均为 0（截图中未标注含义，未入库）。 该条原记 publishedAt=2026-11-15T00:40:00+08:00，但该时刻落在列表可见窗口（2026/11/14 11:36 ~ 2026/12/1 17:27）之内却查无此篇；且原值与「推入草稿箱的时刻」完全吻合，属把推稿时刻误记成发表时刻。对应草稿 media_id 现已 40007（草稿不在箱内），与 memory 记载的 11-15「推完即删／草稿被清空」事件一致。 本地成稿仍存在：本地成稿：草稿/understand-anything-20260715/（memory 记载推稿时刻 11-15 00:40，pool 原值与推稿时刻完全一致）。 ⇒ 按未发表登记（家规：发过才登记）。若确曾发表后又从后台删除，请告知即改回 published。"
     },
     {
       "id": "topic-20260527-003",
@@ -1067,14 +1069,16 @@
       ],
       "source": "GitHub Blog《Migrating the GitHub Copilot runtime to Rust, using Copilot》2026-09-16 + github/copilot-sdk 仓库（MIT）与 docs/ 能力文档树；数据均出自官方原文，行数统计截至 2026-08-21",
       "difficulty": "⭐⭐⭐",
-      "status": "published",
+      "status": "draft",
       "createdAt": "2026-09-20T00:57:00+08:00",
       "selectedAt": "2026-09-20T00:57:00+08:00",
-      "publishedAt": "2026-11-14T17:14:34+08:00",
+      "publishedAt": null,
       "wechatDraftMediaId": "ZcYQQnSQkYyxy87FVQTFQhEPPx8sGGFX9monLSNrzcMgUthfxFA7kE1W0Z-5xnkn",
       "wechatDraftMediaIdHistory": [
         "ZcYQQnSQkYyxy87FVQTFQq9jAZttKnN0hUTDekco2Jn8fs4pBgq5V0e5_04_3cLt"
-      ]
+      ],
+      "publishedAtSource": null,
+      "publishedAtNote": "【2026-12-02 依后台已发表列表更正：未发表】2026-12-02 用户提供公众号后台「已发表内容」列表截图（顶部横幅「你的创作权限已生成(11.09-11.15)」，底部「查看全部已发表内容」）。该列表按发表时间倒序连续排列，最新一条 2026/12/1 17:27、最旧一条 2026/11/14 11:36，中间无断层，故取为「近期已发表」窗口的权威证据（此前本号 freepublish/batchget、datacube 均 48001 无权限，无法经 API 取证）。读数按后台图标顺序读取：👁阅读、💬留言、👍点赞、↗分享、♡收藏；第 6 个铅笔图标读数均为 0（截图中未标注含义，未入库）。 该条原记 publishedAt=2026-11-14T17:14:34+08:00，但该时刻落在列表可见窗口（2026/11/14 11:36 ~ 2026/12/1 17:27）之内却查无此篇；且原值与「推入草稿箱的时刻」完全吻合，属把推稿时刻误记成发表时刻。对应草稿 media_id 现已 40007（草稿不在箱内），与 memory 记载的 11-15「推完即删／草稿被清空」事件一致。 本地成稿仍存在：本地成稿：草稿/20260920-copilot-runtime-rust-clean.html（推稿时刻 11-14 17:14，pool 原值与推稿时刻完全一致）。 ⇒ 按未发表登记（家规：发过才登记）。若确曾发表后又从后台删除，请告知即改回 published。"
     },
     {
       "id": "topic-20261114-001",
@@ -1093,8 +1097,19 @@
       "status": "published",
       "createdAt": "2026-11-14T17:13:00+08:00",
       "selectedAt": "2026-11-14T17:13:00+08:00",
-      "publishedAt": "2026-11-14T17:35:00+08:00",
-      "wechatDraftMediaId": "ZcYQQnSQkYyxy87FVQTFQrdP-S1w1RHiRPYsTzlXplduTmQS8Ff06XpSXQds5lcn"
+      "publishedAt": "2026-11-14T17:25:00+08:00",
+      "wechatDraftMediaId": "ZcYQQnSQkYyxy87FVQTFQrdP-S1w1RHiRPYsTzlXplduTmQS8Ff06XpSXQds5lcn",
+      "publishedAtSource": "backend-published-list",
+      "publishedAtNote": "2026-12-02 用户提供公众号后台「已发表内容」列表截图（顶部横幅「你的创作权限已生成(11.09-11.15)」，底部「查看全部已发表内容」）。该列表按发表时间倒序连续排列，最新一条 2026/12/1 17:27、最旧一条 2026/11/14 11:36，中间无断层，故取为「近期已发表」窗口的权威证据（此前本号 freepublish/batchget、datacube 均 48001 无权限，无法经 API 取证）。读数按后台图标顺序读取：👁阅读、💬留言、👍点赞、↗分享、♡收藏；第 6 个铅笔图标读数均为 0（截图中未标注含义，未入库）。 发表时间以列表为准：2026/11/14 17:25。（此前池内记为 2026-11-14T17:35:00+08:00，已按后台列表更正。） 标题核对：列表显示《下一个超级 App 只属于你一个人—DeepSeek 开放三部曲…》与池内标题前缀一致但被截断，完整标题未取证，未改标题。",
+      "readData": {
+        "publishedAt": "2026-11-14 17:25",
+        "views": 128,
+        "comments": 0,
+        "likes": 2,
+        "shares": 15,
+        "favorites": 3,
+        "note": "后台「已发表内容」列表实测。铅笔图标读数 0，未计入。"
+      }
     },
     {
       "id": "topic-20261115-001",
@@ -1128,14 +1143,16 @@
       "duplicateNote": "2026-11-15 11:57 因误判「v2 被删」而重推的同内容副本，已于 22:5x 主动删除 （v2 已于 10:53 发布，副本留着有二次发布风险）",
       "readData": {
         "publishedAt": "2026-11-15 10:53",
-        "views": 92,
+        "views": 270,
         "comments": 2,
-        "likes": 1,
-        "shares": 10,
+        "likes": 4,
+        "shares": 46,
         "favorites": 0,
-        "note": "截图实测；后台提示「已自动将文章生成为贴图草稿」"
+        "note": "后台「已发表内容」列表实测（本次读数较 11-15 首次录入的 92/2/1/10/0 上涨：阅读 92→270、点赞 1→4、分享 10→46、留言 2→2、收藏 0→0）。铅笔图标读数 0，未计入。"
       },
-      "duplicateDraftDeletedAt": "2026-11-15T22:55:00+08:00"
+      "duplicateDraftDeletedAt": "2026-11-15T22:55:00+08:00",
+      "publishedAtSource": "backend-published-list",
+      "publishedAtNote": "2026-12-02 用户提供公众号后台「已发表内容」列表截图（顶部横幅「你的创作权限已生成(11.09-11.15)」，底部「查看全部已发表内容」）。该列表按发表时间倒序连续排列，最新一条 2026/12/1 17:27、最旧一条 2026/11/14 11:36，中间无断层，故取为「近期已发表」窗口的权威证据（此前本号 freepublish/batchget、datacube 均 48001 无权限，无法经 API 取证）。读数按后台图标顺序读取：👁阅读、💬留言、👍点赞、↗分享、♡收藏；第 6 个铅笔图标读数均为 0（截图中未标注含义，未入库）。 发表时间以列表为准：2026/11/15 10:53。 标题核对：列表显示《Grok Bot 开源替代：创造属于自己的 AI 打工团队—Rakaz…》与池内标题前缀一致（破折号显示 1 个）但被截断，完整标题未取证，未改标题。"
     },
     {
       "id": "topic-20261115-002",
@@ -1153,11 +1170,13 @@
       ],
       "source": "OpenAI 官方发布（知识工作的新纪元 / Codex 全面赋能各类角色 / 收购 Ona）+ openai.com/codex/for-work + 财经 2026-06-05 报道（2026-11-15 复核）",
       "difficulty": "⭐⭐⭐",
-      "status": "published",
+      "status": "draft",
       "createdAt": "2026-06-04T00:00:00+08:00",
       "selectedAt": "2026-06-04T00:00:00+08:00",
-      "publishedAt": "2026-11-15T11:05:00+08:00",
-      "wechatDraftMediaId": "ZcYQQnSQkYyxy87FVQTFQlNV2EKr-XcQG-ESATzsC75G7QkKNEeWRKJi1_6pH3e1"
+      "publishedAt": null,
+      "wechatDraftMediaId": "ZcYQQnSQkYyxy87FVQTFQlNV2EKr-XcQG-ESATzsC75G7QkKNEeWRKJi1_6pH3e1",
+      "publishedAtSource": null,
+      "publishedAtNote": "【2026-12-02 依后台已发表列表更正：未发表】2026-12-02 用户提供公众号后台「已发表内容」列表截图（顶部横幅「你的创作权限已生成(11.09-11.15)」，底部「查看全部已发表内容」）。该列表按发表时间倒序连续排列，最新一条 2026/12/1 17:27、最旧一条 2026/11/14 11:36，中间无断层，故取为「近期已发表」窗口的权威证据（此前本号 freepublish/batchget、datacube 均 48001 无权限，无法经 API 取证）。读数按后台图标顺序读取：👁阅读、💬留言、👍点赞、↗分享、♡收藏；第 6 个铅笔图标读数均为 0（截图中未标注含义，未入库）。 该条原记 publishedAt=2026-11-15T11:05:00+08:00，但该时刻落在列表可见窗口（2026/11/14 11:36 ~ 2026/12/1 17:27）之内却查无此篇；且原值与「推入草稿箱的时刻」完全吻合，属把推稿时刻误记成发表时刻。对应草稿 media_id 现已 40007（草稿不在箱内），与 memory 记载的 11-15「推完即删／草稿被清空」事件一致。 本地成稿仍存在：本地成稿：projects/wechat_helper/草稿/codex-500w/排版_就绪.html（11-15 10:06 推入草稿箱，pool 原值为该时段）。 ⇒ 按未发表登记（家规：发过才登记）。若确曾发表后又从后台删除，请告知即改回 published。"
     },
     {
       "id": "topic-20261118-001",
@@ -1179,7 +1198,7 @@
       "status": "published",
       "createdAt": "2026-11-18T08:45:40+08:00",
       "selectedAt": "2026-11-18T08:45:40+08:00",
-      "publishedAt": "2026-11-26T09:41:10+08:00",
+      "publishedAt": "2026-11-18T20:04:00+08:00",
       "wechatDraftMediaId": "ZcYQQnSQkYyxy87FVQTFQrZjPbd6GNvENoqret3zZ4ND6fmLtDtdiPb08PG_kfcM",
       "verifiedRepos": [
         "0sec-labs/0security ★1441 Apache-2.0 TypeScript v0.38.0",
@@ -1211,16 +1230,16 @@
         "layout": "每段顺序：标题 → meta（地址/星数/许可）→ 标签 → GitHub 主页截图 → 拆什么 → 架构切片 SVG 图 → 范式判断"
       },
       "readData": {
-        "publishedAt": null,
-        "views": null,
+        "publishedAt": "2026-11-18 20:04",
+        "views": 55,
         "comments": null,
-        "likes": null,
-        "shares": null,
-        "favorites": null,
-        "note": "待补。与 2026-11-15 Rakazo（topic-20261115-001）一致，读数需后台截图录入；或等本号开通「数据分析」权限后用 datacube 接口回抓。"
+        "likes": 1,
+        "shares": 5,
+        "favorites": 0,
+        "note": "后台「已发表内容」列表实测。留言图标显示「未开启」⇒ 该篇未开留言，comments 记 null。铅笔图标读数 0，未计入。"
       },
-      "publishedAtSource": "user-confirmed",
-      "publishedAtNote": "用户 11-26 确认已发布。本账号未开通「图文发布/数据分析」权限：freepublish/batchget、datacube/getarticlesummary、getarticletotal、getuserread 全部返回 48001 api unauthorized；后台「已发表内容」页需登录态；且本篇由用户在后台手动发布，我方未调用 publish_draft，无 publish_id 可查。故精确发布时刻与阅读数据均无法经 API 取证。",
+      "publishedAtSource": "backend-published-list",
+      "publishedAtNote": "2026-12-02 用户提供公众号后台「已发表内容」列表截图（顶部横幅「你的创作权限已生成(11.09-11.15)」，底部「查看全部已发表内容」）。该列表按发表时间倒序连续排列，最新一条 2026/12/1 17:27、最旧一条 2026/11/14 11:36，中间无断层，故取为「近期已发表」窗口的权威证据（此前本号 freepublish/batchget、datacube 均 48001 无权限，无法经 API 取证）。读数按后台图标顺序读取：👁阅读、💬留言、👍点赞、↗分享、♡收藏；第 6 个铅笔图标读数均为 0（截图中未标注含义，未入库）。 发表时间以列表为准：2026/11/18 20:04。（此前池内记为 2026-11-26T09:41:10+08:00，已按后台列表更正。） 标题核对：列表显示前缀《从单 Agent 循环到可审计的执行平面—6 个 Agent Harnes…》与池内标题一致，破折号显示 1 个（池内 2 个）且被截断，完整标题未取证，未改标题。 另：本地 草稿/harness-weekly-20261118/draft_media_id.txt 记录两个 mid，池内 mid（…QrZjPbd6GNv…）即本篇来源，与列表时刻自洽。",
       "verificationState": {
         "draftGone": "media_id 返回 40007 invalid media_id，且已不在 list_drafts 中 → 确已发布",
         "emptyDraftAlsoGone": "11-18 箱内那个 08:47 空标题草稿也已不在箱中（应为用户清理，非发布）",
@@ -1250,11 +1269,11 @@
       "source": "用户外来稿（Android16_冻结机制_公众号版(1).html）+ AOSP 源码核对：frameworks/base android16-release 分支的 CachedAppOptimizer / ProcessList / ActivityManagerService，与 common/android/cgroup 冻结子系统、内核 do_freezer_trap 实现",
       "createdAt": "2026-11-26T20:01:00+08:00",
       "selectedAt": "2026-11-26T20:01:00+08:00",
-      "publishedAt": "2026-11-26T22:52:00+08:00",
+      "publishedAt": "2026-11-26T23:02:00+08:00",
       "status": "published",
       "wechatDraftMediaId": "ZcYQQnSQkYyxy87FVQTFQicU9uVBe1P-o96wAwtxXhBvUcSxox1x8RUCEQfT31vT",
-      "publishedAtSource": "user-confirmed",
-      "publishedAtNote": "用户 11-27 00:30 确认已发表。本号未开通「图文发布/数据分析」权限：freepublish/batchget、freepublish/get、datacube/getarticlesummary 全部返回 48001 api unauthorized；后台「已发表内容」页需登录态；且本篇由用户在后台手动发表，我方未调用 publish_draft，无 publish_id 可查。时间取值：该草稿 11-26 22:29 仍在草稿箱（最后一次改稿），22:52 核查时已不在箱内、media_id 回 40007，故实际发表落在 22:29–22:52 区间，此处取区间上界作保守值。精确时刻与阅读数据均无法经 API 取证。",
+      "publishedAtSource": "backend-published-list",
+      "publishedAtNote": "2026-12-02 用户提供公众号后台「已发表内容」列表截图（顶部横幅「你的创作权限已生成(11.09-11.15)」，底部「查看全部已发表内容」）。该列表按发表时间倒序连续排列，最新一条 2026/12/1 17:27、最旧一条 2026/11/14 11:36，中间无断层，故取为「近期已发表」窗口的权威证据（此前本号 freepublish/batchget、datacube 均 48001 无权限，无法经 API 取证）。读数按后台图标顺序读取：👁阅读、💬留言、👍点赞、↗分享、♡收藏；第 6 个铅笔图标读数均为 0（截图中未标注含义，未入库）。 发表时间以列表为准：2026/11/26 23:02。（此前池内记为 2026-11-26T22:52:00+08:00，已按后台列表更正。） 标题核对：列表显示前缀《一个 App 是怎么被“冻死”的—Android 11→17 冻结机制全…》与池内标题一致，但破折号显示为 1 个（池内 2 个）且被列表截断，完整发表标题未取证，故未改标题。",
       "verificationState": {
         "draftGone": "media_id ZcYQQnSQkYyxy87FVQTFQicU9uVBe1P-o96wAwtxXhBvUcSxox1x8RUCEQfT31vT 回 40007 invalid media_id，且已不在 list_drafts 中 → 该草稿已离开草稿箱；用户已确认发表",
         "aospVerified": "源码符号逐条对照 AOSP android16-release 分支与内核源码核对（2026-11-26）：CACHED_APP_MIN_ADJ=900 / HOME_APP_ADJ=600 / FREEZER_DEBOUNCE_TIMEOUT=10_000ms / KEY_FREEZER_BINDER_ENABLED 默认 true 且与内核能力是两回事（第一档归因曾据此修正）；退避三行 timeout=getLastUsedTimeout()/divisor → offset=random(-500,+500) → timeout=max(timeout+offset,1000)",
@@ -1269,18 +1288,18 @@
         "note": "三张架构/时序图均为本号自绘（SVG→Playwright 截图），组件名与常量取自 AOSP 源码，非示意图臆造"
       },
       "readData": {
-        "publishedAt": null,
-        "views": null,
-        "comments": null,
-        "likes": null,
-        "shares": null,
-        "favorites": null,
-        "note": "待补。本号无 datacube 权限（48001），读数需后台截图录入。"
+        "publishedAt": "2026-11-26 23:02",
+        "views": 16,
+        "comments": 2,
+        "likes": 2,
+        "shares": 0,
+        "favorites": 2,
+        "note": "后台「已发表内容」列表实测。铅笔图标读数 0，未计入。"
       }
     },
     {
       "id": "topic-20261126-002",
-      "title": "Magpie 拆解与到 Antigravity 的路由",
+      "title": "Magpie 把Antigravity接入claude",
       "angle": "Magpie 的核心不是代理，是账户与协议的解耦层：把四种 API 方言翻译成一套统一接口（协议翻译是干净的活），再把各家订阅的额度接到同一个池子里（订阅接管是脏的活）。它的边界也写得很清楚——Antigravity 因 Google 收紧反代已被官方摘掉内置插件，只能退到 agy CLI 的官方 ACP 路径；而它自己在社区插件与伪终端之间仍走钢丝。全文拆到四层结构、协议翻译、路由与故障切换、订阅桥、配置改写、密钥遮蔽六层，把「订阅额度能不能被当 API 用」这件事摊开。",
       "outline": [
         "01 一个具体的麻烦（同一个 agent 想用多家订阅的额度）",
@@ -1305,17 +1324,17 @@
       "status": "published",
       "createdAt": "2026-11-26T21:00:00+08:00",
       "selectedAt": "2026-11-26T21:00:00+08:00",
-      "publishedAt": "2026-11-27",
-      "publishedAtSource": "user-confirmed",
-      "publishedAtNote": "用户 2026-12-02 19:05 口述确认已发表（本号三篇同批确认）。publishedAtSource 由 inferred-draft-gone 改为 user-confirmed。**日期仍为窗口推断值，非用户口述**：该草稿 11-27 00:56（最后一次改标题）仍在箱内，11-30 01:08 核查时已消失且 media_id 回 40007 invalid media_id，故发表落在 11-27 00:56 ～ 11-30 01:08 之间，取 11-27 作保守记法。旁证（弱）：11-27 是 11-18～12-01 间仅有的两个无日更 newspic 之一（另一个 11-20 与本篇无关），与该日常档位被长文占用的情形相符，但不能单独作证。精确发表时刻无法经 API 取证：freepublish/batchget、freepublish/get、datacube 均返 48001 api unauthorized，且本篇由用户在后台手动发表，我方未调用 publish_draft，无 publish_id 可查；后台「已发表内容」页需登录态。用户如告知实际时间可修正。",
+      "publishedAt": "2026-11-27T07:46:00+08:00",
+      "publishedAtSource": "backend-published-list",
+      "publishedAtNote": "2026-12-02 用户提供公众号后台「已发表内容」列表截图（顶部横幅「你的创作权限已生成(11.09-11.15)」，底部「查看全部已发表内容」）。该列表按发表时间倒序连续排列，最新一条 2026/12/1 17:27、最旧一条 2026/11/14 11:36，中间无断层，故取为「近期已发表」窗口的权威证据（此前本号 freepublish/batchget、datacube 均 48001 无权限，无法经 API 取证）。读数按后台图标顺序读取：👁阅读、💬留言、👍点赞、↗分享、♡收藏；第 6 个铅笔图标读数均为 0（截图中未标注含义，未入库）。 发表时间以列表为准：2026/11/27 07:46。（此前池内记为 2026-11-27，已按后台列表更正。） 标题核对：后台显示《Magpie 把Antigravity接入claude》，与推稿原题不同，已对齐最终发表标题，原题留存 draftTitleAtCreate。",
       "readData": {
-        "publishedAt": null,
-        "views": null,
-        "comments": null,
-        "likes": null,
-        "shares": null,
-        "favorites": null,
-        "note": "待补。本号无 datacube 权限（48001），读数需后台截图录入。"
+        "publishedAt": "2026-11-27 07:46",
+        "views": 6,
+        "comments": 2,
+        "likes": 1,
+        "shares": 0,
+        "favorites": 0,
+        "note": "后台「已发表内容」列表实测。铅笔图标读数 0，未计入。"
       },
       "verificationState": {
         "draftGone": "media_id ZcYQQnSQkYyxy87FVQTFQrzolEo1Ezd3RFrwcvZZvOupCANKo8mQqB6z7fzt7gjz 回 40007 invalid media_id，且已不在 list_drafts 中 → 该草稿已离开草稿箱（与 android16 topic-20261126-001 用户确认发表后的同型签名）；本次无用户口述，按推断登记为 published，若实为删除请改回。。用户 2026-12-02 19:05 口述确认本篇已发表 ⇒ status 记为 published（事实经用户确认，日期仍为窗口推断）。",
@@ -1325,11 +1344,12 @@
           "Antigravity 封禁与账号处置的细节来自第三方报道，未获 Google 官方渠道二次确认"
         ]
       },
-      "wechatDraftMediaId": "ZcYQQnSQkYyxy87FVQTFQrzolEo1Ezd3RFrwcvZZvOupCANKo8mQqB6z7fzt7gjz"
+      "wechatDraftMediaId": "ZcYQQnSQkYyxy87FVQTFQrzolEo1Ezd3RFrwcvZZvOupCANKo8mQqB6z7fzt7gjz",
+      "draftTitleAtCreate": "Magpie 拆解与到 Antigravity 的路由"
     },
     {
       "id": "topic-20261130-001",
-      "title": "3.3k Star 只用了 5 天：我把 nexu-io/opengame 拆到骨头",
+      "title": "Agent游戏开发套装到了地板—opengame 拆解",
       "angle": "OpenGame 不是从零长出来的引擎，而是把 nexu-io/openmotion 的快照切成一条新产品线：仓库 11-25 上线，第一个提交却是 11-24 的 openmotion 快照，package.json 里 name 仍写着 openmotion。真正的价值在验收而不在生成——12 个可调用动作、5 道可断言闸门（50-tick 冒烟、三档仿真、真机试玩、封面截取、预告片）、1 份可交接工程目录，把「AI 写游戏」从灵感问题改成工程合同问题。全文拆七层架构、Remix 后磁盘落了什么、12 个工具接口、五道闸门、六大坑与 30 分钟上手路径。",
       "outline": [
         "01 ORIGIN 先看它从哪来：这不是一个从零长出来的项目（11-25 上线 vs 11-24 首个提交 = openmotion 快照）",
@@ -1352,17 +1372,17 @@
       "status": "published",
       "createdAt": "2026-11-29T22:00:00+08:00",
       "selectedAt": "2026-11-29T22:00:00+08:00",
-      "publishedAt": "2026-11-30",
-      "publishedAtSource": "user-confirmed",
-      "publishedAtNote": "用户 2026-12-02 19:05 口述确认已发表（本号三篇同批确认）。publishedAtSource 由 inferred-draft-gone 改为 user-confirmed。**日期仍为窗口推断值，非用户口述**：该草稿 11-30 01:08（最后一次换封面后仍可探活）在箱内，12-01 12:08 核查时已消失且 media_id 回 40007 invalid media_id，故发表落在 11-30 01:08 ～ 12-01 12:08 之间，取 11-30 作保守记法。11-30 与 12-01 两天均各自保有当日 newspic，无法据档位缺口进一步定位具体日。精确发表时刻无法经 API 取证：freepublish/batchget、freepublish/get、datacube 均返 48001 api unauthorized，且本篇由用户在后台手动发表，我方未调用 publish_draft，无 publish_id 可查；后台「已发表内容」页需登录态。用户如告知实际时间可修正。",
+      "publishedAt": "2026-11-30T07:32:00+08:00",
+      "publishedAtSource": "backend-published-list",
+      "publishedAtNote": "2026-12-02 用户提供公众号后台「已发表内容」列表截图（顶部横幅「你的创作权限已生成(11.09-11.15)」，底部「查看全部已发表内容」）。该列表按发表时间倒序连续排列，最新一条 2026/12/1 17:27、最旧一条 2026/11/14 11:36，中间无断层，故取为「近期已发表」窗口的权威证据（此前本号 freepublish/batchget、datacube 均 48001 无权限，无法经 API 取证）。读数按后台图标顺序读取：👁阅读、💬留言、👍点赞、↗分享、♡收藏；第 6 个铅笔图标读数均为 0（截图中未标注含义，未入库）。 发表时间以列表为准：2026/11/30 07:32。（此前池内记为 2026-11-30，已按后台列表更正。） 标题核对：后台显示《Agent游戏开发套装到了地板—opengame 拆解》（破折号 1 个），与推稿原题不同，已对齐最终发表标题，原题留存 draftTitleAtCreate。",
       "readData": {
-        "publishedAt": null,
-        "views": null,
-        "comments": null,
-        "likes": null,
-        "shares": null,
-        "favorites": null,
-        "note": "待补。本号无 datacube 权限（48001），读数需后台截图录入。"
+        "publishedAt": "2026-11-30 07:32",
+        "views": 119,
+        "comments": 0,
+        "likes": 1,
+        "shares": 13,
+        "favorites": 0,
+        "note": "后台「已发表内容」列表实测。铅笔图标读数 0，未计入。"
       },
       "verificationState": {
         "draftGone": "media_id ZcYQQnSQkYyxy87FVQTFQt8-ecJLAjyn0XhfX7rIS5UOxv_aXeJqjkHiPt74lEMI 回 40007 invalid media_id，且已不在 list_drafts 中 → 该草稿已离开草稿箱（与 android16 topic-20261126-001 用户确认发表后的同型签名）；本次无用户口述，按推断登记为 published，若实为删除请改回。。用户 2026-12-02 19:05 口述确认本篇已发表 ⇒ status 记为 published（事实经用户确认，日期仍为窗口推断）。",
@@ -1373,11 +1393,12 @@
           "路线图与商业化一节依据作者公开说明，官方未承诺具体时间点"
         ]
       },
-      "wechatDraftMediaId": "ZcYQQnSQkYyxy87FVQTFQt8-ecJLAjyn0XhfX7rIS5UOxv_aXeJqjkHiPt74lEMI"
+      "wechatDraftMediaId": "ZcYQQnSQkYyxy87FVQTFQt8-ecJLAjyn0XhfX7rIS5UOxv_aXeJqjkHiPt74lEMI",
+      "draftTitleAtCreate": "3.3k Star 只用了 5 天：我把 nexu-io/opengame 拆到骨头"
     },
     {
       "id": "topic-20261201-001",
-      "title": "让 AI 画界面，难的不是画得像，是画完你拦不拦得住——A2UI 拆解",
+      "title": "Agent画卡片成熟了，快来用 A2UI 拆解",
       "angle": "A2UI（Google 开源）不是让模型画像素，而是让模型交一份「界面契约」：扁平组件表 + 独立数据模型 + 自描述 schema，客户端按 catalog 注册表拼装原生控件。全文拆三层架构（推理/传输/渲染）、十类协议消息的 A→R 与 R→A 两个方向、catalog.json 一份数据两处读取、协议之上那层「推理格式」为什么必须存在、六个官方渲染器、以及它在 A2A/MCP/AG-UI 生态里的位置。核心判断：它赌的是「多端、远端、跨信任边界、要品牌一致」这一类问题，省 token 是真的，质量折损也是真的。",
       "outline": [
         "01 它到底赌的是什么：生成式 UI 的三档光谱，A2UI 取中间一档",
@@ -1401,17 +1422,17 @@
       "status": "published",
       "createdAt": "2026-12-01T13:05:00+08:00",
       "selectedAt": "2026-12-01T13:05:00+08:00",
-      "publishedAt": "2026-12-02",
-      "publishedAtSource": "user-confirmed",
-      "publishedAtNote": "用户 2026-12-02 18:00 口述确认「已经发了」。API 侧独立佐证：media_id ZcYQQnSQkYyxy87VFQTFQls6pkPFZD5noc124t7JUHR6e0fk_rw-PXtKzXmZL5K1 回 40007 invalid media_id，且已不在 list_drafts（箱内 20 条）中；同批箱内 newspic 探活成功 ⇒ 不是端点故障。精确时刻无 API 取证（freepublish/datacube 48001），日期按用户口述当天记。",
+      "publishedAt": "2026-12-01T17:27:00+08:00",
+      "publishedAtSource": "backend-published-list",
+      "publishedAtNote": "2026-12-02 用户提供公众号后台「已发表内容」列表截图（顶部横幅「你的创作权限已生成(11.09-11.15)」，底部「查看全部已发表内容」）。该列表按发表时间倒序连续排列，最新一条 2026/12/1 17:27、最旧一条 2026/11/14 11:36，中间无断层，故取为「近期已发表」窗口的权威证据（此前本号 freepublish/batchget、datacube 均 48001 无权限，无法经 API 取证）。读数按后台图标顺序读取：👁阅读、💬留言、👍点赞、↗分享、♡收藏；第 6 个铅笔图标读数均为 0（截图中未标注含义，未入库）。 发表时间以列表为准：2026/12/01 17:27。（此前池内记为 2026-12-02，已按后台列表更正。） 标题核对：后台列表显示的发表标题为《Agent画卡片成熟了，快来用 A2UI 拆解》，与推入草稿时的标题不同（用户在后台改过后发表），已按最终发表标题对齐（沿用 4716594「RRSI 稿标题对齐最终发布标题」惯例），推稿时原题留存在 draftTitleAtCreate。",
       "readData": {
-        "publishedAt": null,
-        "views": null,
-        "comments": null,
-        "likes": null,
-        "shares": null,
-        "favorites": null,
-        "note": "待补。本号无 datacube 权限（48001），读数需后台截图录入。"
+        "publishedAt": "2026-12-01 17:27",
+        "views": 8,
+        "comments": 0,
+        "likes": 1,
+        "shares": 0,
+        "favorites": 0,
+        "note": "后台「已发表内容」列表实测（本条为列表最新一条）。铅笔图标读数 0，未计入。"
       },
       "verificationState": {
         "draftGone": "草稿已不在箱内（list_drafts 20 条中无此 media_id），get_draft 回 40007 invalid media_id；对照 newspic 探活成功 ⇒ 端点正常，该草稿确已离开草稿箱（发布后消失）。",
@@ -1424,7 +1445,105 @@
           "协议生态位（A2A/MCP/AG-UI 的分工）为作者判断，非官方定位声明"
         ]
       },
-      "wechatDraftMediaId": "ZcYQQnSQkYyxy87FVQTFQls6pkPFZD5noc124t7JUHR6e0fk_rw-PXtKzXmZL5K1"
+      "wechatDraftMediaId": "ZcYQQnSQkYyxy87FVQTFQls6pkPFZD5noc124t7JUHR6e0fk_rw-PXtKzXmZL5K1",
+      "draftTitleAtCreate": "让 AI 画界面，难的不是画得像，是画完你拦不拦得住——A2UI 拆解"
+    },
+    {
+      "id": "topic-20261114-002",
+      "title": "浏览器不是工具，是第二个沙箱—OpenMinis 的浏览器工具…（后台列表显示截断，完整标题待取证）",
+      "angle": "OpenMinis 内置的 browser_use 不是 Playwright，是一套自写的 WebView 代理（工具描述写「最多三个标签页、十五种动作」，实测已到 22 个动作、动态标签上限）。全仓 3995 个文件里浏览器只占 13 个、317 KB，而这 317 KB 里几乎没有一行在教模型「怎么理解网页」——模型只负责提议一个 action，WebView 只负责渲染，中间处理的是离屏没有合成帧、弹窗不能等人、Google 不让登录、Cookie 删不掉、renderer 卡死后回调永远不来。主线：四层双平台架构 → 工具调用协议 → Android 五层模块 → 一句话到一次点击的 17 步数据流 → 一次工具调用的完整生命周期 → 界面如何显示与接管 → schema 也是代码的一部分 → 标签池与一个真实时序 bug → 离屏渲染与 minis:// → 四道闸（超时/弹窗/登录/Cookie）→ 五处口径差 → 范式判断与普通工程师怎么掌握。结论句：下次看到某个 Agent 宣传「内置浏览器」，别先问支持多少动作，问三件事——离屏截图怎么拿到像素、登录态留在谁的 cookie jar 里、页面卡死时第几秒由谁跳闸。",
+      "outline": [
+        "00 开篇：3995 个文件里浏览器只占 13 个",
+        "整体架构：四层、双平台、一座桥",
+        "工具调用协议：一句话要变成哪种 JSON 才算数",
+        "Android 侧整体架构：五层模块，一个枢纽",
+        "整体数据流转：一句话到一次点击的 17 步",
+        "一次工具调用的完整生命周期：定义、注册、查找、下发、执行",
+        "界面如何显示，又如何接管",
+        "一个工具，两道门：schema 也是代码的一部分",
+        "一次调用，从 tool_use 到一张图片",
+        "标签池：动态上限、所有权，和一个真实时序 bug",
+        "离屏渲染与 minis://：把浏览器缝回 Linux 沙箱",
+        "四道闸：超时、弹窗、登录、Cookie",
+        "五处口径差：读 schema 之外，还得读实现",
+        "范式判断，以及普通工程师怎么掌握它",
+        "结语：那 317 KB，全是 WebView 不肯配合的部分"
+      ],
+      "difficulty": "⭐⭐⭐⭐",
+      "source": "本地成稿：草稿/openminis-browser-20261114/draft_content_backup.html（415613 字符、9 张表、15 个 h 级小节；封面 cover_openminis_browser.png）+ 仓库 github.com/OpenMinis/OpenMinis 镜像（Android 源码，2026-11 口径）+ 后台已发表列表读数",
+      "status": "published",
+      "createdAt": "2026-11-14T09:00:00+08:00",
+      "selectedAt": "2026-11-14T09:00:00+08:00",
+      "publishedAt": "2026-11-14T11:36:00+08:00",
+      "publishedAtSource": "backend-published-list",
+      "publishedAtNote": "2026-12-02 用户提供公众号后台「已发表内容」列表截图（顶部横幅「你的创作权限已生成(11.09-11.15)」，底部「查看全部已发表内容」）。该列表按发表时间倒序连续排列，最新 2026/12/1 17:27、最旧 2026/11/14 11:36，中间无断层 ⇒ 该区间内凡已发表者必在其中，故为权威证据（本号 freepublish/batchget、datacube 均 48001 无权限，无法经 API 取证）。读数按后台图标顺序读取：👁阅读、💬留言、👍点赞、↗分享、♡收藏；第 6 个铅笔图标读数均为 0（截图未标注含义，未入库）。 标题核对：后台列表显示为《浏览器不是工具，是第二个沙箱—OpenMinis 的浏览器工具…》（列表截断，末尾带省略号），本地成稿首行标题作《浏览器不是工具，是第二个沙箱：它没有自己的内核，却要自己扛下渲染、登录和超时》；两者同源但标题不同，完整发表标题未取证，池内暂记列表可见前缀。",
+      "readData": {
+        "publishedAt": "2026-11-14 11:36",
+        "views": 66,
+        "comments": 0,
+        "likes": 1,
+        "shares": 8,
+        "favorites": 0,
+        "note": "后台「已发表内容」列表实测。铅笔图标读数 0，未计入。"
+      }
+    },
+    {
+      "id": "topic-20261118-002",
+      "title": "端侧接得住大模型了，分工得按数据重划",
+      "angle": "Edge0 放出 145B 模型权重，官方说法是「在一台笔记本上跑起来」——不是手机，是笔记本。端侧模型长期卡在只能干轻活，卡点不是没人想做，是内存墙；共享矩阵加三层存储把这道墙绕过去了。最反直觉的一点：端侧能接的活变多了，划线的标准却没跟着变——以前量模型多大，现在该量数据在哪。",
+      "outline": [
+        "事件原因：Edge0 放出 145B 权重，「笔记本级」端侧",
+        "最反直觉的一点：能接的活变多，划线标准没跟着变",
+        "图2：端侧现在能接的活 / 图3：内存墙是怎么绕过去的 / 图4：端云分工现在按什么划 / 图5：你的项目今天该查的四件事",
+        "信息留存区：规模/结构/上下文/速度/驻留/手机档/引擎/端侧语音/起播/时间/仓库",
+        "反面证据：跑分是厂商自测、技术报告未放出、基座在三项基准上还高一点、MacBook Pro 那句走在文档前、桌面版只有 Windows、两套社区许可"
+      ],
+      "difficulty": "⭐⭐⭐",
+      "source": "本地成稿：草稿箱 mid …DUCbzBr2TMD4Kv（正文 862 字符、0 图、简报体裁）+ 仓库 github.com/Edge0-AI/Edge0（Edge0-145B，11-13 发布）+ 后台已发表列表读数",
+      "status": "published",
+      "createdAt": "2026-11-18T07:00:00+08:00",
+      "selectedAt": "2026-11-18T07:00:00+08:00",
+      "publishedAt": "2026-11-18T07:30:00+08:00",
+      "publishedAtSource": "backend-published-list",
+      "publishedAtNote": "2026-12-02 用户提供公众号后台「已发表内容」列表截图（顶部横幅「你的创作权限已生成(11.09-11.15)」，底部「查看全部已发表内容」）。该列表按发表时间倒序连续排列，最新 2026/12/1 17:27、最旧 2026/11/14 11:36，中间无断层 ⇒ 该区间内凡已发表者必在其中，故为权威证据（本号 freepublish/batchget、datacube 均 48001 无权限，无法经 API 取证）。读数按后台图标顺序读取：👁阅读、💬留言、👍点赞、↗分享、♡收藏；第 6 个铅笔图标读数均为 0（截图未标注含义，未入库）。 ⚠️ 同题草稿仍在箱内：mid …DUCbzBr2TMD4Kv（update_time 2026-11-18 07:37，即本篇发表后 7 分钟）尚未删除，重复发表风险，待用户决定是否清理。",
+      "readData": {
+        "publishedAt": "2026-11-18 07:30",
+        "views": 10,
+        "comments": 0,
+        "likes": 0,
+        "shares": 1,
+        "favorites": 0,
+        "note": "后台「已发表内容」列表实测。铅笔图标读数 0，未计入。"
+      }
+    },
+    {
+      "id": "topic-20261120-001",
+      "title": "理解 harness 的最快方式，是自己写一个",
+      "angle": "Anthropic 官方 2024 年底就写过：最成功的那些 Agent 都没用复杂框架或专用库，而是用简单可组合的模式自己搭，建议先直接调 LLM API。本篇给收官这一期一个判据——理解 harness 不靠读一万八千个文件，靠自己写一个 214 行的。最反直觉的一点：写 harness 的难点从来不是让模型更聪明，是把 98.4% 的确定性基础设施写扎实；200 行里模型只占 4 处。",
+      "outline": [
+        "事件原因：这不是劝人不用框架，是给收官这一期一个判据",
+        "最反直觉的一点：难点不是让模型更聪明，是把 98.4% 的确定性基础设施写扎实",
+        "图2：200 行里模型只占 4 处 / 图3：七个部件各管什么 / 图4：今天就能抄走的六行 / 图5：照抄前要改的四处",
+        "信息留存区：入口/分界/停止/反馈/权限/上下文/工具/沙箱/断点/搜一搜",
+        "反面证据：多数场景一次 LLM 调用加检索就够、用框架就要看懂底下的代码、本篇 214 行只跑通链路不保证效果好"
+      ],
+      "difficulty": "⭐⭐⭐",
+      "source": "本地成稿：草稿箱 mid …3880hbFUUQiN54（正文 789 字符、0 图、简报体裁）+ 后台已发表列表读数",
+      "status": "published",
+      "createdAt": "2026-11-20T07:00:00+08:00",
+      "selectedAt": "2026-11-20T07:00:00+08:00",
+      "publishedAt": "2026-11-20T08:31:00+08:00",
+      "publishedAtSource": "backend-published-list",
+      "publishedAtNote": "2026-12-02 用户提供公众号后台「已发表内容」列表截图（顶部横幅「你的创作权限已生成(11.09-11.15)」，底部「查看全部已发表内容」）。该列表按发表时间倒序连续排列，最新 2026/12/1 17:27、最旧 2026/11/14 11:36，中间无断层 ⇒ 该区间内凡已发表者必在其中，故为权威证据（本号 freepublish/batchget、datacube 均 48001 无权限，无法经 API 取证）。读数按后台图标顺序读取：👁阅读、💬留言、👍点赞、↗分享、♡收藏；第 6 个铅笔图标读数均为 0（截图未标注含义，未入库）。 ⚠️ 同题草稿仍在箱内：mid …3880hbFUUQiN54（update_time 2026-11-21 07:03，即本篇发表后一天）尚未删除，重复发表风险，待用户决定是否清理。 本篇的已发表 media_id 未取证（候选 …QgPrPYrIKef0 来自 草稿/harness-weekly-20261118/draft_media_id.txt，该 mid 现已 40007，未能确认即本篇，故池内 wechatDraftMediaId 留空）。",
+      "readData": {
+        "publishedAt": "2026-11-20 08:31",
+        "views": 9,
+        "comments": 0,
+        "likes": 0,
+        "shares": 1,
+        "favorites": 0,
+        "note": "后台「已发表内容」列表实测。铅笔图标读数 0，未计入。"
+      }
     }
   ]
 }
