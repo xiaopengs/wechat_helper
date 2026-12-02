@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updatedAt": "2026-12-01T05:58:00.000000Z",
+  "updatedAt": "2026-12-02T10:05:00.000000Z",
   "topics": [
     {
       "id": "topic-20260906-001",
@@ -1374,6 +1374,57 @@
         ]
       },
       "wechatDraftMediaId": "ZcYQQnSQkYyxy87FVQTFQt8-ecJLAjyn0XhfX7rIS5UOxv_aXeJqjkHiPt74lEMI"
+    },
+    {
+      "id": "topic-20261201-001",
+      "title": "让 AI 画界面，难的不是画得像，是画完你拦不拦得住——A2UI 拆解",
+      "angle": "A2UI（Google 开源）不是让模型画像素，而是让模型交一份「界面契约」：扁平组件表 + 独立数据模型 + 自描述 schema，客户端按 catalog 注册表拼装原生控件。全文拆三层架构（推理/传输/渲染）、十类协议消息的 A→R 与 R→A 两个方向、catalog.json 一份数据两处读取、协议之上那层「推理格式」为什么必须存在、六个官方渲染器、以及它在 A2A/MCP/AG-UI 生态里的位置。核心判断：它赌的是「多端、远端、跨信任边界、要品牌一致」这一类问题，省 token 是真的，质量折损也是真的。",
+      "outline": [
+        "01 它到底赌的是什么：生成式 UI 的三档光谱，A2UI 取中间一档",
+        "02 三层架构：模型和屏幕之间隔了三道工序（推理/传输/渲染）",
+        "03 协议解剖：一张扁平表，一份数据模型，十类消息分两个方向",
+        "04 Catalog：一份 JSON，两个方向各读一次，组件白名单拦下未注册组件",
+        "05 推理格式：为什么要在协议之上再加一层（省 token 的代价）",
+        "06 渲染器：一份 JSON，六种原生（React/Angular/Lit/Flutter/SwiftUI/Compose）",
+        "07 生态位：A2A、MCP、AG-UI 各管一段，它补的是界面描述这块空缺",
+        "08 工程现实：它还很年轻，而且不打算装老",
+        "附：一分钟体验 A2UI Composer / 五分钟 Quickstart / 给编码 agent 装官方 skill",
+        "写在最后：命中哪几条，它就是公开方案里最成熟的一个"
+      ],
+      "difficulty": "⭐⭐⭐⭐",
+      "figures": {
+        "count": 11,
+        "note": "11 张正文图全部带 alt（外来稿原本一张都没有，按图注逐张补齐）：3 张本号自绘（三档光谱图、三层架构图、扁平表/数据模型/渲染器三段对照）、2 张本号自绘流程与生态图（一次点击七步往返、A2A/MCP/AG-UI 生态位）、1 张本号重画的 eval 图表（按仓库 checked-in 基线，非外来稿那张）、4 张官方仓库/站点截图（a2ui.org 首页、组件示例墙、六个渲染器、MCP Calculator 演示）。正文 2 张表。",
+        "altCompleted": 11
+      },
+      "source": "用户外来稿（A2UI_深度拆解_排版_摸鱼绿_moyu-green_2---2a6bf8ad….html）+ google/a2ui-project/a2ui 仓库核对（2026-12-01 快照）：19.1k ★ / 8 Parts + Conclusion / 4,917 个 blob（git tree 递归，truncated=false）/ 约 2,000 次提交 / 161 个分支 / 33 个 tag；协议 v1_0 两份 oneOf 逐条数出 A→R 六 + R→A 四 = 十类消息；Basic Catalog 18 个组件 / 14 个函数；六个官方渲染器；eval core_v1_0 基线 gemini-3.5-flash / temperature 0 / 51 样本",
+      "status": "published",
+      "createdAt": "2026-12-01T13:05:00+08:00",
+      "selectedAt": "2026-12-01T13:05:00+08:00",
+      "publishedAt": "2026-12-02",
+      "publishedAtSource": "user-confirmed",
+      "publishedAtNote": "用户 2026-12-02 18:00 口述确认「已经发了」。API 侧独立佐证：media_id ZcYQQnSQkYyxy87VFQTFQls6pkPFZD5noc124t7JUHR6e0fk_rw-PXtKzXmZL5K1 回 40007 invalid media_id，且已不在 list_drafts（箱内 20 条）中；同批箱内 newspic 探活成功 ⇒ 不是端点故障。精确时刻无 API 取证（freepublish/datacube 48001），日期按用户口述当天记。",
+      "readData": {
+        "publishedAt": null,
+        "views": null,
+        "comments": null,
+        "likes": null,
+        "shares": null,
+        "favorites": null,
+        "note": "待补。本号无 datacube 权限（48001），读数需后台截图录入。"
+      },
+      "verificationState": {
+        "draftGone": "草稿已不在箱内（list_drafts 20 条中无此 media_id），get_draft 回 40007 invalid media_id；对照 newspic 探活成功 ⇒ 端点正常，该草稿确已离开草稿箱（发布后消失）。",
+        "verified": "仓库事实逐条对照 a2ui-project/a2ui main 分支核对（2026-12-01 快照）：协议消息为十类（A→R 六 + R→A 四），非外来稿所写「九个」；仓库文件为 4,917 个 blob（git tree 递归计数 truncated=false），非「6,000 多个」；Basic Catalog 18 个组件 / 14 个函数；六个官方渲染器；eval 以仓库 checked-in 基线为准（gemini-3.5-flash / 51 样本）——输入 token −52.6%、生成代码 token −68.0%、schema 准确率 96.1% 持平，但 LLM 判定质量 92.2%→89.2%；thinking 不设上限（255 样本）schema 96.9%→87.8%、判定质量 93.1%→84.5%。共修正 13 处事实，其中上述两处为硬错。",
+        "caveats": [
+          "Star 19.1k 为 12-01 快照量级，仓库仍在涨，引用需注明取数时间",
+          "eval 数字取仓库 checked-in 基线；外来稿原图自述为 gemini-3.8-flash / 54 样本，与基线非同一次 run，不能混用",
+          "文中已如实写明质量折损（92.2%→89.2%、93.1%→84.5%），与原稿「准确率一点没掉」相反，勿再回退到原稿口径",
+          "Kotlin Agent SDK 官方已标 legacy，在用的是 Python / TypeScript / Dart 三份；Swift 只做客户端",
+          "协议生态位（A2A/MCP/AG-UI 的分工）为作者判断，非官方定位声明"
+        ]
+      },
+      "wechatDraftMediaId": "ZcYQQnSQkYyxy87FVQTFQls6pkPFZD5noc124t7JUHR6e0fk_rw-PXtKzXmZL5K1"
     }
   ]
 }
