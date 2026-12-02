@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updatedAt": "2026-12-02T10:05:00.000000Z",
+  "updatedAt": "2026-12-02T11:10:00.000000Z",
   "topics": [
     {
       "id": "topic-20260906-001",
@@ -1306,8 +1306,8 @@
       "createdAt": "2026-11-26T21:00:00+08:00",
       "selectedAt": "2026-11-26T21:00:00+08:00",
       "publishedAt": "2026-11-27",
-      "publishedAtSource": "inferred-draft-gone",
-      "publishedAtNote": "无用户口述确认，按草稿消失推断已发表。证据：media_id ZcYQQnSQkYyxy87FVQTFQrzolEo1Ezd3RFrwcvZZvOupCANKo8mQqB6z7fzt7gjz 回 40007 invalid media_id，且已不在 list_drafts 中；同批确认仍在箱内的 newspic 探活成功 ⇒ 不是端点故障。时间窗：11-27 00:56（最后一次改标题，仍在箱内）→ 11-30 01:08 核查时已消失。旁证（弱）：11-27 是 11-18～12-01 间仅有的两个无日更 newspic 之一（另一个 11-20 与本篇无关），与该日常档位被长文占用的情形相符，但不能单独作证。本号无 freepublish/datacube 权限（48001），精确发表时刻无法经 API 取证；用户如告知实际时间可修正。",
+      "publishedAtSource": "user-confirmed",
+      "publishedAtNote": "用户 2026-12-02 19:05 口述确认已发表（本号三篇同批确认）。publishedAtSource 由 inferred-draft-gone 改为 user-confirmed。**日期仍为窗口推断值，非用户口述**：该草稿 11-27 00:56（最后一次改标题）仍在箱内，11-30 01:08 核查时已消失且 media_id 回 40007 invalid media_id，故发表落在 11-27 00:56 ～ 11-30 01:08 之间，取 11-27 作保守记法。旁证（弱）：11-27 是 11-18～12-01 间仅有的两个无日更 newspic 之一（另一个 11-20 与本篇无关），与该日常档位被长文占用的情形相符，但不能单独作证。精确发表时刻无法经 API 取证：freepublish/batchget、freepublish/get、datacube 均返 48001 api unauthorized，且本篇由用户在后台手动发表，我方未调用 publish_draft，无 publish_id 可查；后台「已发表内容」页需登录态。用户如告知实际时间可修正。",
       "readData": {
         "publishedAt": null,
         "views": null,
@@ -1318,7 +1318,7 @@
         "note": "待补。本号无 datacube 权限（48001），读数需后台截图录入。"
       },
       "verificationState": {
-        "draftGone": "media_id ZcYQQnSQkYyxy87FVQTFQrzolEo1Ezd3RFrwcvZZvOupCANKo8mQqB6z7fzt7gjz 回 40007 invalid media_id，且已不在 list_drafts 中 → 该草稿已离开草稿箱（与 android16 topic-20261126-001 用户确认发表后的同型签名）；本次无用户口述，按推断登记为 published，若实为删除请改回。",
+        "draftGone": "media_id ZcYQQnSQkYyxy87FVQTFQrzolEo1Ezd3RFrwcvZZvOupCANKo8mQqB6z7fzt7gjz 回 40007 invalid media_id，且已不在 list_drafts 中 → 该草稿已离开草稿箱（与 android16 topic-20261126-001 用户确认发表后的同型签名）；本次无用户口述，按推断登记为 published，若实为删除请改回。。用户 2026-12-02 19:05 口述确认本篇已发表 ⇒ status 记为 published（事实经用户确认，日期仍为窗口推断）。",
         "verified": "全文以用户外来稿为基础；11-27 另据 yetone/magpie README 与官方公告复核两点——Magpie 本体是本地网关（127.0.0.1:3425）；内置 Antigravity 插件已被官方移除（v0.1.4232 起）、社区改走官方 agy CLI ACP 路径（opencode-agy-cli-auth）。",
         "caveats": [
           "协议翻译的具体方言差异与订阅桥的伪终端实现细节未逐条回到 yetone/magpie 源码复核，稿内描述以外来稿与公开文档为准",
@@ -1353,8 +1353,8 @@
       "createdAt": "2026-11-29T22:00:00+08:00",
       "selectedAt": "2026-11-29T22:00:00+08:00",
       "publishedAt": "2026-11-30",
-      "publishedAtSource": "inferred-draft-gone",
-      "publishedAtNote": "无用户口述确认，按草稿消失推断已发表。证据：media_id ZcYQQnSQkYyxy87FVQTFQt8-ecJLAjyn0XhfX7rIS5UOxv_aXeJqjkHiPt74lEMI 回 40007 invalid media_id，且已不在 list_drafts 中；同批确认仍在箱内的 newspic 探活成功 ⇒ 不是端点故障。时间窗：11-30 01:08（最后一次换封面后仍可探活）→ 12-01 12:08 核查时已消失。11-30 与 12-01 两天均各自保有当日 newspic，无法据档位缺口定位具体日，故取推送当日作保守记法。精确发表时刻无法经 API 取证（freepublish/datacube 48001）；用户如告知实际时间可修正。",
+      "publishedAtSource": "user-confirmed",
+      "publishedAtNote": "用户 2026-12-02 19:05 口述确认已发表（本号三篇同批确认）。publishedAtSource 由 inferred-draft-gone 改为 user-confirmed。**日期仍为窗口推断值，非用户口述**：该草稿 11-30 01:08（最后一次换封面后仍可探活）在箱内，12-01 12:08 核查时已消失且 media_id 回 40007 invalid media_id，故发表落在 11-30 01:08 ～ 12-01 12:08 之间，取 11-30 作保守记法。11-30 与 12-01 两天均各自保有当日 newspic，无法据档位缺口进一步定位具体日。精确发表时刻无法经 API 取证：freepublish/batchget、freepublish/get、datacube 均返 48001 api unauthorized，且本篇由用户在后台手动发表，我方未调用 publish_draft，无 publish_id 可查；后台「已发表内容」页需登录态。用户如告知实际时间可修正。",
       "readData": {
         "publishedAt": null,
         "views": null,
@@ -1365,7 +1365,7 @@
         "note": "待补。本号无 datacube 权限（48001），读数需后台截图录入。"
       },
       "verificationState": {
-        "draftGone": "media_id ZcYQQnSQkYyxy87FVQTFQt8-ecJLAjyn0XhfX7rIS5UOxv_aXeJqjkHiPt74lEMI 回 40007 invalid media_id，且已不在 list_drafts 中 → 该草稿已离开草稿箱（与 android16 topic-20261126-001 用户确认发表后的同型签名）；本次无用户口述，按推断登记为 published，若实为删除请改回。",
+        "draftGone": "media_id ZcYQQnSQkYyxy87FVQTFQt8-ecJLAjyn0XhfX7rIS5UOxv_aXeJqjkHiPt74lEMI 回 40007 invalid media_id，且已不在 list_drafts 中 → 该草稿已离开草稿箱（与 android16 topic-20261126-001 用户确认发表后的同型签名）；本次无用户口述，按推断登记为 published，若实为删除请改回。。用户 2026-12-02 19:05 口述确认本篇已发表 ⇒ status 记为 published（事实经用户确认，日期仍为窗口推断）。",
         "verified": "仓库事实逐条对照 nexu-io/opengame main 分支核对（2026-11-29/30 快照）：首个提交 2026-11-24「Initialize OpenGame from the OpenMotion next snapshot」(Source: nexu-io/openmotion@1c9ecaa)；package.json 首行 name=openmotion；12 个 openmotion_game_* 工具；MAX_PUBLISH_FILES=500；docs/opengame-setup.md 的 24 小时静默更新窗口；22 个本地 Agent 与架构文档 29 client definitions 的口径差；作者自绘 4 张架构图 + 16 张仓库原图。",
         "caveats": [
           "Star / Fork / 提交数为 11-30 快照，仓库仍在涨，引用时需注明取数时间",
