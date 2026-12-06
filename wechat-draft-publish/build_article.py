@@ -132,8 +132,9 @@ def bold_orange(text):
 
 
 def code_inline(text):
-    """内联代码"""
-    return f'<span style="font-size:14px;color:{accent};background-color:{bg_quote};padding:2px 6px;border-radius:3px;">{text}</span>'
+    """内联代码（自动转义 < >，避免 <target> 被浏览器当标签吃掉）"""
+    safe = (str(text).replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;'))
+    return f'<span style="font-size:14px;color:{accent};background-color:{bg_quote};padding:2px 6px;border-radius:3px;">{safe}</span>'
 
 
 def subheading(text):
