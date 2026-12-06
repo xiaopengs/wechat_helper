@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updatedAt": "2026-12-02T11:30:00.000000Z",
+  "updatedAt": "2026-12-07T00:30:00.000000Z",
   "topics": [
     {
       "id": "topic-20260906-001",
@@ -1543,6 +1543,52 @@
         "shares": 1,
         "favorites": 0,
         "note": "后台「已发表内容」列表实测。铅笔图标读数 0，未计入。"
+      }
+    },
+    {
+      "id": "topic-20261205-001",
+      "title": "CUDA 没被开源——EwokOS 8 年手写的边缘栈，能干什么、怎么用",
+      "draftTitleAtCreate": "CUDA 没被开源——EwokOS 8 年手写的边缘栈，能干什么、怎么用",
+      "angle": "从「CUDA 被开源」这条误传切入，拆 EwokOS 这条一个人手写八年的边缘栈：自带微内核（驱动是用户态进程不是内核代码）、自带 GPU 驱动、自带编译器与推理引擎、并用 KUDA 提供 CUDA 驱动 API 的兼容层。全文讲清前世今生（从一台学习机长成边缘栈）、三层架构、能力盘点（推理/训练/编解码各能到哪）、部署（QEMU 三步 → 真板四步，构建变量与 rootfs 分层）、使用（把模型跑起来并对外提供接口）、边界与代价（哪些是真的、哪些被夸大）。核心判断：CUDA 的护城河是三层——API 形状 / 算子库 / 驱动与工具链，KUDA 只够得着第一层，cuDNN、cuBLAS 那一层没人开源也没打算开源；所以「CUDA 被开源」不成立，但「有人花八年自建了一套能跑 CUDA API 的栈」成立。",
+      "outline": [
+        "00 先说结论：CUDA 一行没开源，被开源的是兼容层；KUDA 只做到 M0",
+        "01 前世今生：一台学习机怎么长成边缘栈（EwokOS / ewokos.hardwares / ewokos.projects 三仓分工）",
+        "02 架构：驱动是进程，不是内核代码（微内核 + 用户态驱动 + 用户态编译器）",
+        "03 能力盘点：推理 / 训练 / 编解码各能到哪，哪些是真能跑、哪些是纸面",
+        "04 部署：先在 QEMU 里跑起来，再上真板（四步路径 + 构建变量 ARCH/ARCH_VER/HW/SMP/PAGE_SIZE/LOAD_ADDRESS/BSP_LFLAGS）",
+        "05 使用：把模型跑起来，再对外提供接口（模型加载、推理调用、服务化）",
+        "06 边界与代价：哪些是真的，哪些被夸大了",
+        "07 移动端架构师视角：手机 NPU 的碎片化，和这是一道题",
+        "08 适用对象、启发，以及最后一句"
+      ],
+      "difficulty": "⭐⭐⭐⭐",
+      "figures": {
+        "count": 4,
+        "note": "正文 4 张图：1 张 GitHub 仓库真实截图（gh-repo.png）+ 3 张本号自绘（fig_timeline 发展时间线、fig_arch 三层架构、fig_layers 分层图）。封面走 gzh-cover 新流程：满版 21:9 场景图 + PIL 中文标题带，终检自动项全过。",
+        "altCompleted": 4
+      },
+      "source": "本地成稿：草稿箱 mid …Qj8ezjaPPVeK…（正文 48241 字符 / 62757 字节 / 4 图；封面 cover_final.jpg）+ 仓库 github.com/MisaZhu/ewokos 三仓核对（ewokos 主仓 / ewokos.hardwares 板级 / ewokos.projects，2026-12-05 快照）+ 板级 README 原文（qcom/8gen3、nvidia/orin.nano 的 make/efi/部署/串口/验证边界）+ 用户口述确认已发表",
+      "status": "published",
+      "createdAt": "2026-12-05T12:53:00+08:00",
+      "selectedAt": "2026-12-05T12:53:00+08:00",
+      "publishedAt": "2026-12-05T14:21:00+08:00",
+      "publishedAtSource": "user-confirmed",
+      "publishedAtNote": "两轴分开记：事实轴=用户口述确认（2026-12-07 00:19 用户「文章已经发了」），日期轴=证据窗口推断值，未被确认当天覆盖。证据窗口下界 2026-12-05 12:53（v3 推稿后 list_drafts 命中同题 1 条 + get_draft 回 news_item，双重确认在箱内）；上界 2026-12-05 14:21（复查时 get_draft 回 40007 且 list_drafts 箱内无此稿，同批对照组稿件探活成功，排除端点/凭证整体故障）。精确发表时刻不可经 API 取证：freepublish/batchget 与 datacube 均 48001 无权限，且本号从未调 publish_draft，无 publish_id 可查。补登条目，此前从未登记 ⇒ id 按发表日编号（与存量「按登记日编号」的条目不混）。⚠️ 回退路径：若用户提供后台「已发表内容」列表截图，则按列表改记精确到分的发表时刻与五项读数（图标序位 👁阅读→💬留言→👍点赞→↗分享→♡收藏），并核对最终标题是否被改过；若实为删除而非发表，则 status 退回 draft、publishedAt 置 null。已发表 media_id 未取证（publish_id 只有我方自己调 publish_draft 才会产生），故 publishedMediaId 留空。",
+      "verificationState": "① v3 草稿 mid …Qj8ezjaPPVeK… 于 2026-12-05 12:53 推入草稿箱，推后回读（title/author/digest/thumb 一致、正文 48241 字符 / 4 图、关键段落齐全、零硬伤）；② 2026-12-05 14:21 复查：list_drafts 全量翻页（25 条）确认无同题草稿 → 无重复发表风险；③ 该 mid 探活回 40007 invalid media_id，与同日对照组稿件探活成功并列 → 已离开草稿箱（40007 单独不足以区分发表与删除，故以用户口述为准）；④ 箱内同题草稿 0 条（避免重复发表）；⑤ 2026-12-07 00:19 用户口述确认已发表。",
+      "wechatDraftMediaId": "ZcYQQnSQkYyxy87FVQTFQj8ezjaPPVeK7iGvmBhbs3G1FtF598uNonFpb2tiMIBJ",
+      "wechatDraftMediaIdHistory": [
+        "ZcYQQnSQkYyxy87FVQTFQtahbDZL48-Ks2RLWKKUZHsibn1WL0x_1sMMUiOWnS2B6-vLQ6tRr5AFuOHq_zuhaPiLNk9aPAd3JKWlKs",
+        "ZcYQQnSQkYyxy87FVQTFQvuBri6xjIli-PYkU7EFSZVYIl0pLNLYnG_mkSQ33Xme",
+        "ZcYQQnSQkYyxy87FVQTFQj8ezjaPPVeK7iGvmBhbs3G1FtF598uNonFpb2tiMIBJ"
+      ],
+      "publishedMediaId": null,
+      "readData": {
+        "views": null,
+        "comments": null,
+        "likes": null,
+        "shares": null,
+        "favorites": null,
+        "note": "未取证：用户尚未提供后台「已发表内容」列表截图；本号 freepublish/batchget、datacube 均 48001 无权限，无法经 API 取读数。补图后按图标序位（👁阅读→💬留言→👍点赞→↗分享→♡收藏）逐格填，第 6 个铅笔图标读数恒为 0 且无含义，不映射进任何字段。留言位若显示「未开启」记 null 而非 0。"
       }
     }
   ]
