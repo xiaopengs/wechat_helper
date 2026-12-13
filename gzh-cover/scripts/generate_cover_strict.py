@@ -32,7 +32,7 @@ PALETTES = {
         "accent ribbons"
     ),
     "cinema-navy": (
-        "Deep-sea midnight navy room, warm cinema projector beam from upper right, glowing screen, "
+        "Deep-sea midnight navy room, warm cinema projector beam from upper right, "
         "amber gold ribbon accent, pure white lettering, film-grain depth"
     ),
     "retro-living": (
@@ -56,8 +56,8 @@ PALETTES = {
         "cool teal and cream tones, clean minimal comic shading"
     ),
     "xuan-paper": (
-        "Warm rice-paper studio with ink wash bamboo shadows, cinnabar red seal, brass magnifier, "
-        "calligraphic humanistic mood, muted cream and ink"
+        "Warm cream studio with ink wash bamboo shadows on a plain wall, brass magnifier, "
+        "humanistic mood, muted cream and ink"
     ),
 }
 
