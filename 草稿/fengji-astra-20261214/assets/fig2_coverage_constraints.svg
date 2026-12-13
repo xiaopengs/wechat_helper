@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1326" viewBox="0 0 1080 1326"><rect width="1080" height="1326" fill="#FFFFFF"/><text x="60" y="92" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="46" fill="#1F2933" font-weight="bold" text-anchor="start">覆盖率三约束 × 端侧的具体形状</text>
+<text x="60" y="161" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="32" fill="#5D6B77" font-weight="normal" text-anchor="start">同一个框架，落到手机上就长成这三样东西</text>
+<rect x="60" y="239" width="960" height="274" rx="14" fill="#F4F8FD" stroke="#C8D8EC" stroke-width="2"/>
+<circle cx="108" cy="289" r="26" fill="#1a73e8"/>
+<text x="108" y="300" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="32" fill="#FFFFFF" font-weight="bold" text-anchor="middle">1</text>
+<text x="152" y="297" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="34" fill="#1F2933" font-weight="bold" text-anchor="start">先进制程的产能瓶颈</text>
+<text x="152" y="356" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="36" fill="#ff6b35" font-weight="bold" text-anchor="start">能装进手机的算力</text>
+<text x="152" y="420" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="33" fill="#5D6B77" font-weight="normal" text-anchor="start">SoC、内存、功耗、散热一起封顶；跑得动的模型只在一</text>
+<text x="152" y="469" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="33" fill="#5D6B77" font-weight="normal" text-anchor="start">小批旗舰机上跑得动，设备白名单是第一道门槛。</text>
+<rect x="60" y="539" width="960" height="274" rx="14" fill="#F4F8FD" stroke="#C8D8EC" stroke-width="2"/>
+<circle cx="108" cy="589" r="26" fill="#1a73e8"/>
+<text x="108" y="600" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="32" fill="#FFFFFF" font-weight="bold" text-anchor="middle">2</text>
+<text x="152" y="597" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="34" fill="#1F2933" font-weight="bold" text-anchor="start">组织的惯性</text>
+<text x="152" y="656" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="36" fill="#ff6b35" font-weight="bold" text-anchor="start">发版节奏与系统版本碎片</text>
+<text x="152" y="720" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="33" fill="#5D6B77" font-weight="normal" text-anchor="start">系统版本、机型分档、审核流程、灰度策略一起牵着走，</text>
+<text x="152" y="769" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="33" fill="#5D6B77" font-weight="normal" text-anchor="start">能力从可用到铺开常按季度计。</text>
+<rect x="60" y="839" width="960" height="274" rx="14" fill="#F4F8FD" stroke="#C8D8EC" stroke-width="2"/>
+<circle cx="108" cy="889" r="26" fill="#1a73e8"/>
+<text x="108" y="900" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="32" fill="#FFFFFF" font-weight="bold" text-anchor="middle">3</text>
+<text x="152" y="897" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="34" fill="#1F2933" font-weight="bold" text-anchor="start">原子世界的摩擦力</text>
+<text x="152" y="956" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="36" fill="#ff6b35" font-weight="bold" text-anchor="start">相机、传感器、后台、弱网</text>
+<text x="152" y="1020" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="33" fill="#5D6B77" font-weight="normal" text-anchor="start">拍照发烫、后台被杀、飞行模式没网、用户等三秒就划走</text>
+<text x="152" y="1069" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="33" fill="#5D6B77" font-weight="normal" text-anchor="start">。模型更聪明，这些摩擦力一个都不会消失。</text>
+<rect x="60" y="1139" width="960" height="157" rx="14" fill="#FFF3EC" stroke="#ff6b35" stroke-width="3"/>
+<text x="88" y="1201" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="34" fill="#ff6b35" font-weight="bold" text-anchor="start">所以「模型趋同、技巧贬值」在端侧发生得更晚；而端侧工</text>
+<text x="88" y="1252" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="34" fill="#ff6b35" font-weight="bold" text-anchor="start">程师的价值，恰好落在摩擦力那一侧。</text></svg>

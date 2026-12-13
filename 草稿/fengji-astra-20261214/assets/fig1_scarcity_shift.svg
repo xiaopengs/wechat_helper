@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1387" viewBox="0 0 1080 1387"><rect width="1080" height="1387" fill="#FFFFFF"/><text x="60" y="92" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="46" fill="#1F2933" font-weight="bold" text-anchor="start">稀缺性上移：能力差距收窄之后，稀缺性往两头走</text>
+<text x="60" y="161" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="32" fill="#5D6B77" font-weight="normal" text-anchor="start">同一代模型发布时的共同结构 · 2026-12 · GPT-6.3 Astra</text>
+<rect x="60" y="235" width="960" height="200" rx="14" fill="#F4F8FD" stroke="#C8D8EC" stroke-width="2"/>
+<text x="88" y="291" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="32" fill="#1a73e8" font-weight="bold" text-anchor="start">过去的竞争战场</text>
+<text x="88" y="342" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="34" fill="#1F2933" font-weight="normal" text-anchor="start">谁更会用 AI：提示词技巧、工具熟练度、流程打磨。这一层</text>
+<text x="88" y="393" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="34" fill="#1F2933" font-weight="normal" text-anchor="start">的差异全部来自「人」。</text>
+<path d="M 514 459 L 566 459 L 540 497 Z" fill="#ff6b35"/>
+<rect x="60" y="521" width="960" height="251" rx="14" fill="#FFF6EC" stroke="#F3C79A" stroke-width="2"/>
+<text x="88" y="577" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="32" fill="#ff6b35" font-weight="bold" text-anchor="start">能力差距收窄</text>
+<text x="88" y="628" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="34" fill="#1F2933" font-weight="normal" text-anchor="start">常规任务上，谁用 SOTA AI 输出都不会有显著差异；成本又</text>
+<text x="88" y="679" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="34" fill="#1F2933" font-weight="normal" text-anchor="start">塌了一个数量级。用户感知不到，靠「熟练」建立的优势就</text>
+<text x="88" y="730" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="34" fill="#1F2933" font-weight="normal" text-anchor="start">同时归零。</text>
+<path d="M 514 796 L 566 796 L 540 834 Z" fill="#ff6b35"/>
+<rect x="60" y="858" width="960" height="149" rx="14" fill="#F1F8F4" stroke="#B9DCC6" stroke-width="2"/>
+<text x="88" y="914" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="32" fill="#1a73e8" font-weight="bold" text-anchor="start">新的稀缺位置 · 供给侧</text>
+<text x="88" y="965" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="34" fill="#1F2933" font-weight="normal" text-anchor="start">谁有模型、有算力：芯片产能、训练集群、模型本身。</text>
+<rect x="60" y="1029" width="960" height="200" rx="14" fill="#F1F8F4" stroke="#B9DCC6" stroke-width="2"/>
+<text x="88" y="1085" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="32" fill="#1a73e8" font-weight="bold" text-anchor="start">新的稀缺位置 · 落地侧</text>
+<text x="88" y="1136" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="34" fill="#1F2933" font-weight="normal" text-anchor="start">谁能把模型送进真实世界：系统边界、失败半径、评测集、</text>
+<text x="88" y="1187" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="34" fill="#1F2933" font-weight="normal" text-anchor="start">流程改造。</text>
+<rect x="60" y="1251" width="960" height="106" rx="14" fill="#FFF3EC" stroke="#ff6b35" stroke-width="3"/>
+<text x="88" y="1313" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="34" fill="#ff6b35" font-weight="bold" text-anchor="start">中间那一层，也就是「操作技巧」，正在被抽干。</text></svg>
