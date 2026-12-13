@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updatedAt": "2026-12-07T00:55:00.000000Z",
+  "updatedAt": "2026-12-13T17:36:00.000000Z",
   "topics": [
     {
       "id": "topic-20260906-001",
@@ -1594,6 +1594,54 @@
         "note": "后台「已发表内容」列表实测（2026-12-07 00:19 截图，本轮首次取数）。留言位显示「未开启」⇒ comments 为 null，不是 0。"
       },
       "updatedAt": "2026-12-07T00:55:00+08:00"
+    },
+    {
+      "id": "topic-20261214-001",
+      "title": "用ML Kit构建移动端侧Agentic Workflows",
+      "draftTitleAtCreate": "用ML Kit构建移动端侧Agentic Workflows",
+      "angle": "ML Kit 新增 Agentic Workflows（依赖坐标 com.google.mlkit:genai-agent），把端侧 Agent 的循环、工具、记忆和护栏全下沉为系统托管层：AgentRunner 跑循环、派发工具、压缩历史、封顶轮次，开发者只写「智能体定义 + 类型化工具」。全文拆五层栈（应用层 / genai-agent 编排层 / genai-prompt 模型访问层 / Android AICore 系统服务层 / Gemini Nano 4 模型层）、四阶段闭环与 10 轮默认上限、AppFunctions 工具契约（KSP 编译期生成 schema）与三级调用方权限、会话持久化与摘要/滑动窗口两种压缩策略、事件流与六类错误码，以及四道真门槛：Gemini Nano 4 设备白名单、预览版身份不受 SLA 保护、Kotlin 2.1.20 构建链要求、AICore 配额与后台调用被禁。核心判断：它卖的不是模型，是一整套关于「端侧 Agent 该怎么被约束」的契约——值得按它的抽象重构自己的端侧架构，但预览阶段 + 机型挑剔 + 构建链门槛 + 后台禁用，意味着现在还不能无脑全量铺开。",
+      "outline": [
+        "01 POSITIONING 定位：ML Kit 三层 API 里的中间那一层，AgentRunner 是编排层不是新模型",
+        "02 ARCHITECTURE 架构：从你的 App 到 Gemini Nano 的五层栈，两个对象（Agent 配置 / AgentRunner 执行）",
+        "03 AGENTIC LOOP 循环：观察→推理→执行→评估四阶段闭环，10 轮默认上限是资源终止条件",
+        "04 TOOL CONTRACT 工具：AppFunctions + KSP 生成 schema，三级调用方权限，装饰器做人工确认",
+        "05 MEMORY 记忆：会话存储四个挂起方法、原子写入、摘要/滑动窗口两种压缩策略 × 两种触发器、关闭/删除/清空三档语义",
+        "06 EVENT STREAM 事件流：文本/工具调用/工具响应三类事件，兜底分支必须留，六类错误码的处理方式",
+        "07 HARD LIMITS 边界：设备白名单、预览版身份、Kotlin 2.1.20 构建链、配额与前台限制四道门槛",
+        "08 VERDICT 判断：什么该放端侧、什么该上云，端云混合架构建议 + 落地前六项自检"
+      ],
+      "difficulty": "⭐⭐⭐⭐",
+      "figures": {
+        "count": 0,
+        "note": "正文 0 张插图、7 张表格（API 三层对比表 / 五层栈 / 工具契约与权限表 / 压缩策略表 / 生命周期语义表 / 事件类型表 / 错误码表）+ 多段 Kotlin 与 Gradle 代码块。封面走 gzh-cover 流程：满版 21:9 无字场景图（本地定制 prompt，硬禁一切会承载文字的物件）+ PIL 合成中文标题带，终检自动 7 项全过、safe_crop 通过（原生 2.333:1）。",
+        "altCompleted": 0
+      },
+      "source": "本地成稿：草稿箱 mid …Q8C21lpgQ6（正文 96964 字符 / 0 图 / 7 表；封面 wechat_helper/草稿/_outputs/mlkit-agent-20261211/assets/cover_final.png，永久素材 media_id ZcYQQnSQkYyxy87FVQTFQl-_uD4DfUm2zX4-fPlQaLADtyrbhdJxJ271h-WnN1mD）+ 依据 Google 开发者文档整理（ML Kit 智能体工作流概览 / 入门 / 定义工具 / 管理会话和生命周期 / 流式事件与界面集成 / AICore 开发者预览版与 GenAI API 概览）+ 用户口述确认已发表",
+      "status": "published",
+      "createdAt": "2026-12-11T01:07:00+08:00",
+      "selectedAt": "2026-12-11T01:07:00+08:00",
+      "publishedAt": "2026-12-14T01:36:00+08:00",
+      "publishedAtSource": "user-confirmed",
+      "publishedAtNote": "两轴分开记：事实轴=用户口述确认（2026-12-14 01:36 用户「已经发表」），日期轴=证据窗口推断值，未被确认当天覆盖。证据窗口下界 2026-12-11 02:05 前后（封面 + 摘要回写后回读确认仍在箱内：title/author/digest/thumb 一致、正文 96964 字符、零乱码、五个关键结构齐全）；上界 2026-12-14 01:36（用户口述时点，同时复查确认该稿已不在箱内）。精确发表时刻不可经 API 取证：freepublish/batchget 与 datacube 均 48001 无权限，本号从未调 publish_draft，无 publish_id 可查 ⇒ publishedAt 取窗口上界。⚠️ 回退路径：若用户提供后台「已发表内容」列表截图，则按列表改记精确到分的发表时刻与五项读数（图标序位 👁阅读→💬留言→👍点赞→↗分享→♡收藏），并核对最终标题是否被改过；若实为删除而非发表，则 status 退回 draft、publishedAt 置 null。已发表 media_id 未取证（publish_id 只有我方自己调 publish_draft 才会产生），故 publishedMediaId 留 null。",
+      "verificationState": "① 2026-12-11 02:0x 封面 + 摘要回写同一 media_id（未新建副本），回读校验：title/author/digest/thumb_media_id 一致、正文 96964 字符与原稿等长、乱码特征正则 [ÃÂåæä][\\x80-\\xbf] 命中 0、抽查首尾文字（首 QUOTE / 末「三连，我们下篇见。」）正常、AgentRunner / AppFunctions / ACCESS_LEVEL / MAX_TURNS_EXCEEDED / Kotlin 2.1.20 五处关键结构均在；② 2026-12-14 01:36 复查：该 media_id 的 get_draft 回 40007 invalid media_id，同期对照组草稿 get_draft 回 success ⇒ 端点与凭证整体正常，该稿确已离开草稿箱（40007 单独不足以区分发表与删除，故以用户口述为准）；③ 草稿箱全量翻页（31 条）确认同题草稿 0 条 ⇒ 无重复发表风险；④ 用户口述确认已发表。",
+      "wechatDraftMediaId": "ZcYQQnSQkYyxy87FVQTFQt_GWDYbd6V7S5N-jigjRf5gc7ukp90CbmT8C21lpgQ6",
+      "publishedMediaId": null,
+      "readData": {
+        "publishedAt": "2026-12-14 01:36",
+        "views": null,
+        "comments": null,
+        "likes": null,
+        "shares": null,
+        "favorites": null,
+        "note": "读数未取证：本号 freepublish/batchget、datacube 均 48001 无权限，且本号从未调 publish_draft（无 publish_id 可查），读数只能从后台「已发表内容」列表截图读取。publishedAt 字段记的是证据窗口上界，非平台给出的精确发表时刻（见 publishedAtNote）。"
+      },
+      "caveats": [
+        "publishedAt 为证据窗口上界（2026-12-14 01:36），真实发表时刻在 [2026-12-11 02:05, 2026-12-14 01:36] 区间内，待后台截图校正",
+        "文中接口名、默认值与版本号取自 Google 开发者文档快照，预览版 API 可能已变更，引用需注明取数时间",
+        "正文零配图，信息密度全靠表格与代码块承载，与本号既往「自绘架构图」惯例不同",
+        "封面提示词迭代 15 版才消除 MiniMax image-01 的伪文字（显示器/窗玻璃/纸张/招牌上会自行长出不可读汉字），解法是从构图里删干净这些物件，不是靠 prompt 写 no text——待沉淀进 gzh-cover 技能"
+      ],
+      "updatedAt": "2026-12-14T01:36:00+08:00"
     }
   ]
 }
