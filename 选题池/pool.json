@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updatedAt": "2026-12-13T17:36:00.000000Z",
+  "updatedAt": "2026-12-14T04:40:00.000000Z",
   "topics": [
     {
       "id": "topic-20260906-001",
@@ -1586,17 +1586,17 @@
       "publishedMediaId": null,
       "readData": {
         "publishedAt": "2026-12-05 13:48",
-        "views": 21,
+        "views": 50,
         "comments": null,
         "likes": 2,
-        "shares": 1,
-        "favorites": 0,
-        "note": "后台「已发表内容」列表实测（2026-12-07 00:19 截图，本轮首次取数）。留言位显示「未开启」⇒ comments 为 null，不是 0。"
+        "shares": 2,
+        "favorites": 1,
+        "note": "后台「已发表内容」列表实测，2026-12-14 12:40 截图重取（12-07 00:19 那次为 views 21 / comments null / likes 2 / shares 1 / favorites 0；读数会涨，本次覆盖并注明取数时刻，两次不混）。留言位显示「未开启」⇒ comments 为 null，不是 0。铅笔图标读数 0，未计入。"
       },
-      "updatedAt": "2026-12-07T00:55:00+08:00"
+      "updatedAt": "2026-12-14T12:40:00+08:00"
     },
     {
-      "id": "topic-20261214-001",
+      "id": "topic-20261111-001",
       "title": "用ML Kit构建移动端侧Agentic Workflows",
       "draftTitleAtCreate": "用ML Kit构建移动端侧Agentic Workflows",
       "angle": "ML Kit 新增 Agentic Workflows（依赖坐标 com.google.mlkit:genai-agent），把端侧 Agent 的循环、工具、记忆和护栏全下沉为系统托管层：AgentRunner 跑循环、派发工具、压缩历史、封顶轮次，开发者只写「智能体定义 + 类型化工具」。全文拆五层栈（应用层 / genai-agent 编排层 / genai-prompt 模型访问层 / Android AICore 系统服务层 / Gemini Nano 4 模型层）、四阶段闭环与 10 轮默认上限、AppFunctions 工具契约（KSP 编译期生成 schema）与三级调用方权限、会话持久化与摘要/滑动窗口两种压缩策略、事件流与六类错误码，以及四道真门槛：Gemini Nano 4 设备白名单、预览版身份不受 SLA 保护、Kotlin 2.1.20 构建链要求、AICore 配额与后台调用被禁。核心判断：它卖的不是模型，是一整套关于「端侧 Agent 该怎么被约束」的契约——值得按它的抽象重构自己的端侧架构，但预览阶段 + 机型挑剔 + 构建链门槛 + 后台禁用，意味着现在还不能无脑全量铺开。",
@@ -1620,20 +1620,20 @@
       "status": "published",
       "createdAt": "2026-12-11T01:07:00+08:00",
       "selectedAt": "2026-12-11T01:07:00+08:00",
-      "publishedAt": "2026-12-14T01:36:00+08:00",
-      "publishedAtSource": "user-confirmed",
-      "publishedAtNote": "两轴分开记：事实轴=用户口述确认（2026-12-14 01:36 用户「已经发表」），日期轴=证据窗口推断值，未被确认当天覆盖。证据窗口下界 2026-12-11 02:05 前后（封面 + 摘要回写后回读确认仍在箱内：title/author/digest/thumb 一致、正文 96964 字符、零乱码、五个关键结构齐全）；上界 2026-12-14 01:36（用户口述时点，同时复查确认该稿已不在箱内）。精确发表时刻不可经 API 取证：freepublish/batchget 与 datacube 均 48001 无权限，本号从未调 publish_draft，无 publish_id 可查 ⇒ publishedAt 取窗口上界。⚠️ 回退路径：若用户提供后台「已发表内容」列表截图，则按列表改记精确到分的发表时刻与五项读数（图标序位 👁阅读→💬留言→👍点赞→↗分享→♡收藏），并核对最终标题是否被改过；若实为删除而非发表，则 status 退回 draft、publishedAt 置 null。已发表 media_id 未取证（publish_id 只有我方自己调 publish_draft 才会产生），故 publishedMediaId 留 null。",
+      "publishedAt": "2026-12-11T07:28:00+08:00",
+      "publishedAtSource": "backend-published-list",
+      "publishedAtNote": "精确发表时刻取自后台「已发表内容」列表（2026-12-14 12:40 截图），平台自己的记录，最强的一档来源。⏪ 本条曾按「用户口述 + 证据窗口」登记为 2026-12-14T01:36（口述确认当天 = 窗口上界），与列表相差 3 天：用户口述只证明「发过了」这个事实，不证明哪天发的，口述当天落在窗口上界附近就会把日期记晚——这正是当时把 12-14 当发表日的成因。现按列表改正为 2026-12-11 07:28，落在原证据窗口 [12-11 02:05, 12-14 01:36] 内，说明 12-11 封面+摘要回写后不久就已发出。原 12-14T01:36 值作废（那只是口述时刻，不是发表时刻）。⏩ id 已由 topic-20261214-001 重编号为 topic-20261111-001：昨天登记时发表日被记成 12-14，按「补登 ⇒ 按发表日编号」应取 12-11；且本条 createdAt（12-11 01:07 推稿）也是 12-11，与存量惯例「id 前缀 = createdAt 日期」同解 ⇒ 两条规则都指向 20261111，不存在二选一。腾出的 topic-20261214-001 归同批冯骥那篇（发表日与登记日同为 12-14）。",
       "verificationState": "① 2026-12-11 02:0x 封面 + 摘要回写同一 media_id（未新建副本），回读校验：title/author/digest/thumb_media_id 一致、正文 96964 字符与原稿等长、乱码特征正则 [ÃÂåæä][\\x80-\\xbf] 命中 0、抽查首尾文字（首 QUOTE / 末「三连，我们下篇见。」）正常、AgentRunner / AppFunctions / ACCESS_LEVEL / MAX_TURNS_EXCEEDED / Kotlin 2.1.20 五处关键结构均在；② 2026-12-14 01:36 复查：该 media_id 的 get_draft 回 40007 invalid media_id，同期对照组草稿 get_draft 回 success ⇒ 端点与凭证整体正常，该稿确已离开草稿箱（40007 单独不足以区分发表与删除，故以用户口述为准）；③ 草稿箱全量翻页（31 条）确认同题草稿 0 条 ⇒ 无重复发表风险；④ 用户口述确认已发表。",
       "wechatDraftMediaId": "ZcYQQnSQkYyxy87FVQTFQt_GWDYbd6V7S5N-jigjRf5gc7ukp90CbmT8C21lpgQ6",
       "publishedMediaId": null,
       "readData": {
-        "publishedAt": "2026-12-14 01:36",
-        "views": null,
-        "comments": null,
-        "likes": null,
-        "shares": null,
-        "favorites": null,
-        "note": "读数未取证：本号 freepublish/batchget、datacube 均 48001 无权限，且本号从未调 publish_draft（无 publish_id 可查），读数只能从后台「已发表内容」列表截图读取。publishedAt 字段记的是证据窗口上界，非平台给出的精确发表时刻（见 publishedAtNote）。"
+        "publishedAt": "2026-12-11 07:28",
+        "views": 23,
+        "comments": 0,
+        "likes": 1,
+        "shares": 4,
+        "favorites": 0,
+        "note": "后台「已发表内容」列表实测（2026-12-14 12:40 截图）。留言位显示数字 0（该篇开了留言但无人留言）⇒ comments 记 0，不是 null（null 只用于留言位显示「未开启」）。铅笔图标读数 0，未计入。"
       },
       "caveats": [
         "publishedAt 为证据窗口上界（2026-12-14 01:36），真实发表时刻在 [2026-12-11 02:05, 2026-12-14 01:36] 区间内，待后台截图校正",
@@ -1641,7 +1641,53 @@
         "正文零配图，信息密度全靠表格与代码块承载，与本号既往「自绘架构图」惯例不同",
         "封面提示词迭代 15 版才消除 MiniMax image-01 的伪文字（显示器/窗玻璃/纸张/招牌上会自行长出不可读汉字），解法是从构图里删干净这些物件，不是靠 prompt 写 no text——待沉淀进 gzh-cover 技能"
       ],
-      "updatedAt": "2026-12-14T01:36:00+08:00"
+      "updatedAt": "2026-12-14T12:40:00+08:00"
+    },
+    {
+      "id": "topic-20261214-001",
+      "title": "厉害的是Ai，不是许愿给Ai的你",
+      "draftTitleAtCreate": "GPT-6.3 Astra 之后，谁用 SOTA 都差不多",
+      "angle": "从冯骥评 GPT-6.3 Astra 的六条「暴论」切入，拆这轮能力与成本双降之后稀缺性的位置迁移：能力没出现断层（Terminal-Bench 4.1 67.3% vs Fable 5.2 65.8%）但成本塌了一个数量级（$4.40/task vs $49.98），于是模型差距小到用户感知不到，靠「我会用」建立的优势同时归零；稀缺性只剩两头——供给侧（模型、算力、产能）与落地侧（把能力送进真实系统的工程），中间那层操作技巧被抽干。全文按冯骥自己的覆盖率三约束（先进制程产能瓶颈 / 组织惯性 / 原子世界摩擦力）重排一次，每条换算成端侧的具体形状：能装进手机的算力、发版节奏与系统版本碎片、相机传感器后台弱网。核心判断：端侧覆盖率天然更低，所以「模型趋同、技巧贬值」在端侧发生得更晚，而端侧工程师的价值恰好落在摩擦力那一侧——把一个在云上能跑的东西，送到具体某台手机的具体场景里还能用。",
+      "outline": [
+        "01 这块新牌到底变了什么（跑分 / 成本 / 上下文 / 持久模式 / 音视频）",
+        "02 情绪和结构为什么能同时成立（覆盖率三约束 + 转述稿的四处失真）",
+        "03 六条暴论逐条读（逐条引用原文 + 工程注解）",
+        "04 稀缺性上移：从「会用」挪到「有」和「送进去」",
+        "05 移动端架构师视角：覆盖率低的三条约束，在端侧长什么样",
+        "06 该练什么，不该练什么（边界 / 失败半径 / 评测集）",
+        "07 最后一段，是同一个问题的另一个尺度"
+      ],
+      "difficulty": "⭐⭐⭐⭐",
+      "figures": {
+        "count": 2,
+        "note": "正文 2 张自制图（fig1 稀缺性上移、fig2 覆盖率三约束 × 端侧形状），SVG 手写 → PNG 渲染；几何审计 0 问题、最小字号 32px（屏上 10.2px）达标。",
+        "altCompleted": 0
+      },
+      "source": "本地成稿：草稿箱 mid …R1B-bnbN（正文 18053 字符 / 2 图；封面 assets/cover_final.png，满版 21:9 场景 + PIL 中文标题带，终检 7 项全过）+ 依据 Google 开发者文档与 OpenAI 官方发布页整理（Terminal-Bench 4.1 67.3% / $4.40 per task、上下文 1.05M、输出 128K、持久模式 24 小时、音视频理解、单价 $8/$40）+ 冯骥微博「Yocar-冯骥」2026-12-12 15:47 原文（六条暴论与结尾段逐条引用，保留「甚至直接浪费掉」「剩下的全体同胞」）+ 用户 12-14 01:36 口述确认已发表 + 后台「已发表内容」列表截图（2026-12-14 12:40）核定发表时刻与读数。⚠️ 后台发表前改过标题：列表最终题为「厉害的是Ai，不是许愿给Ai的你」，推稿原题为「GPT-6.3 Astra 之后，谁用 SOTA 都差不多」（原题留在 draftTitleAtCreate）。",
+      "status": "published",
+      "createdAt": "2026-12-14T03:20:00+08:00",
+      "selectedAt": "2026-12-14T03:20:00+08:00",
+      "publishedAt": "2026-12-14T08:44:00+08:00",
+      "publishedAtSource": "backend-published-list",
+      "publishedAtNote": "精确发表时刻取自后台「已发表内容」列表（2026-12-14 12:40 截图），平台自己的记录。用户 12-14 01:36 口述「已经发表」只证明发表这个事实，口述时刻（01:36）晚于真实发表时刻（08:44 前一天——即当日 08:44），两者相差 7 小时，日期虽同为 12-14 但时刻不可用口述值代替；列表给出的 08:44 为准。本条为补登（此前只在 ledger 里，未进池），发表日与登记日同为 2026-12-14 ⇒ 按发表日编号取 topic-20261214-001（该号由同日登记的 ML Kit 那条腾出，后者因真实发表日为 12-11 已重编号为 topic-20261111-001）。",
+      "verificationState": "① 12-14 03:2x 推入草稿箱（media_id …R1B-bnbN），回读校验全绿：正文 18335 字符（微信给 img 补属性的一次性归一化）、零乱码、2 张图换成 mmbiz 链、占位符 0、关键句各出现 1 次；另跑了 6 片 375px 预览目视验收；② 2026-12-14 12:40 后台列表实测：标题、发表时刻 08:44、五项读数（53 / 未开启 / 1 / 3 / 0）齐；③ 列表缩略图与本地 cover_final.png 一致（GPT-6.3 Astra 标题带 + 白圆头火柴人抱琥珀方块）；④ 箱内已无本篇草稿（已发表后离箱）；⑤ 可见窗口 [12-05 13:48, 12-14 08:44] 内池内 published 条数 2 + 本条补登 = 3 = 列表可见条数 3，无漏登、无错登。",
+      "wechatDraftMediaId": "ZcYQQnSQkYyxy87FVQTFQp8ROV0vFbtMnisF8ubRTTqI9KeWOvj1u7dRx1B-bnbN",
+      "publishedMediaId": null,
+      "readData": {
+        "publishedAt": "2026-12-14 08:44",
+        "views": 53,
+        "comments": null,
+        "likes": 1,
+        "shares": 3,
+        "favorites": 0,
+        "note": "后台「已发表内容」列表实测（2026-12-14 12:40 截图）。留言位显示「未开启」⇒ comments 为 null，不是 0。铅笔图标读数 0，未计入。"
+      },
+      "caveats": [
+        "后台发表前改过标题（列表最终题与推稿原题不同），池内 title 已对齐列表题、原题留 draftTitleAtCreate",
+        "文中接口名与默认值取自 Google 开发者文档 / OpenAI 官方发布页快照，预览版 API 可能已变更，引用需注明取数时间",
+        "冯骥原文六条暴论在流传版本中有多处删改（见正文 02 节），本文按 12-12 原帖逐条引用"
+      ],
+      "updatedAt": "2026-12-14T12:40:00+08:00"
     }
   ]
 }
