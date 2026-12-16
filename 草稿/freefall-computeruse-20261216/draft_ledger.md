@@ -2,15 +2,41 @@
 
 | 项 | 值 |
 | --- | --- |
-| 标题 | 拆解 Freefall：AI 学会用电脑之后，稀缺性挪到了哪一头 |
-| 摘要 | 12 月 14 日 OpenAI 刚把 computer use 塞进桌面 App，隔天就有人把这事儿开源了。真正稀缺的已经不是它会点鼠标，是它开始知道什么时候该停下来问你。 |
+| 标题 | OpenAI 刚让 AI 学会自己用电脑，隔天就有人把这事儿开源了 |
+| 摘要 | OpenAI 刚把 computer use 塞进 ChatGPT 桌面 App，隔天就有人把这事儿开源了。真正有意思的不是它会点鼠标，是它开始知道什么时候该停。 |
 | 作者 | AI开源拆解 |
-| 正文 | 23772 字符（本地）/ 24232 字符（微信回读，含 img 属性归一化） |
-| 正文图 | 3 张（1 张仓库主页实拍 + 2 张自制 SVG→PNG） |
-| 封面 | assets/cover_final.png（满版 21:9 场景图 + PIL 中文标题带，teal-lab 色板，seed 7） |
-| 草稿 media_id | `ZcYQQnSQkYyxy87FVQTFQkJNDQBW4lZEbhjdYa7tja6b9eK86wYqzL6L6Rw4N7BU` |
-| 封面 media_id | `ZcYQQnSQkYyxy87FVQTFQnuQW1tpZQGTkIqbooznr6ZL3ssTxqTklb9LNnOcBo7F` |
+| 正文 | **外来稿原样内容**，微信回读 20560 字符 |
+| 正文图 | 2 张（外来稿自带：仓库主页实拍 + 外来稿那张架构图），base64 已上传换链 |
+| 封面 | assets/cover_final.png（满版 21:9 场景图 + PIL 中文标题带，teal-lab 色板，seed 7，标题带按原标题重合成） |
+| 草稿 media_id | `ZcYQQnSQkYyxy87FVQTFQsp1Ny7w7JdVIelf7cL90bunQE_yhcbKtScuFOct0SSz` |
+| 封面 media_id | `ZcYQQnSQkYyxy87FVQTFQvSKykJ8l0mOyayT9In35myEVT74t0zYbl1dxiKZGapY` |
 | 状态 | **已入草稿箱，未发表**。本号无 freepublish 权限，发表需用户在后台手工点 |
+
+## 〇、第二轮：用户 21:00 指示「直接将 html 的内容贴进去到草稿」
+
+**用户要的是外来稿原样内容，不是我重写的那版。** 上一轮推的草稿（`…kJNDQBW4lZEbhjd…`）
+已被用户删除（`get_draft` 回 40007 invalid media_id，箱内 37 条无本篇）⇒ 本轮是**新建**，
+不是 `update_draft` 覆盖。
+
+正文处理：**只做微信必要的标签等价转换，不改一个字**。
+
+| 原标签 | 转成 | 为什么 |
+| --- | --- | --- |
+| `header` / `figure` / `figcaption` / `div` | `section` | 微信剥这些标签，转换后 inline style 原样保留，视觉不变 |
+| `h1` | 摘掉（那行文字另作草稿标题字段） | 草稿标题字段已承载它，正文再留一份会重复 |
+| `p` | `section` | 与本号版式一致（正文段是 section，不是裸 `<p>`） |
+| `code` | `span` | 微信剥 `<code>`，inline 样式保留 |
+
+两张 base64 内嵌图上传后换成 mmbiz 链（`sz_mmbiz_png` / `mmbiz_png`），正文零 base64 残留。
+回读全绿：非白名单标签 0、裸 `<p>` 0、占位符 0、U+FFFD 0、本地路径残留 0、标题重复 0、摘要宽 64。
+
+**同时清了一处痕迹**：被删草稿上传的封面永久素材（`…QW1tpZQGTkIqbooznr6ZL3ss`）
+不会随草稿删除自动回收 ⇒ `material/del_material` 手动删掉（errcode 0）。
+新封面在用，保留。
+
+**保留意见（用户已知情并选择原文）**：正文与那张外来稿架构图仍含 `ChangeGate` / `VAD` /
+`confirmed_to_agent` 三个源码里不存在的名字，以及 `2,081 个 pytest`、96×60 缩略图、
+1.5 差异阈值、2 秒心跳、0.7 阈值这些查不到出处的数字。
 
 ## 一、来路：外来稿，不是本号 build
 
