@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1336" viewBox="0 0 1080 1336"><rect width="1080" height="1336" fill="#FFFFFF"/><text x="56" y="92" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="44" fill="#1F2933" font-weight="bold" text-anchor="start">两道闸之外，稀缺性挪到了哪一侧</text>
+<text x="56" y="158" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="32" fill="#5D6B77" font-weight="normal" text-anchor="start">能力差距收窄后，护城河从「会用」挪到两头</text>
+<rect x="56" y="236" width="968" height="230" rx="12" fill="#F7F8FA" stroke="#DDE3EA" stroke-width="2"/>
+<text x="138" y="294" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="36" fill="#5D6B77" font-weight="bold" text-anchor="start">中间那层正在被抽干</text>
+<circle cx="98" cy="282" r="22" fill="#5D6B77"/>
+<text x="98" y="290" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="32" fill="#FFFFFF" font-weight="bold" text-anchor="middle">A</text>
+<text x="138" y="348" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="32" fill="#1F2933" font-weight="normal" text-anchor="start">谁更会用 AI：提示词技巧、工具熟练度、流程打磨。这一层</text>
+<text x="138" y="396" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="32" fill="#1F2933" font-weight="normal" text-anchor="start">的差异全部来自「人」，而模型之间的差距正小到用户感知</text>
+<text x="138" y="444" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="32" fill="#1F2933" font-weight="normal" text-anchor="start">不到——于是这部分优势同时归零。</text>
+<rect x="56" y="484" width="968" height="230" rx="12" fill="#F4F8FD" stroke="#C8D8EC" stroke-width="2"/>
+<text x="138" y="542" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="36" fill="#1a73e8" font-weight="bold" text-anchor="start">往上：模型与算力</text>
+<circle cx="98" cy="530" r="22" fill="#1a73e8"/>
+<text x="98" y="538" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="32" fill="#FFFFFF" font-weight="bold" text-anchor="middle">B</text>
+<text x="138" y="596" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="32" fill="#1F2933" font-weight="normal" text-anchor="start">谁能拿到前沿模型和算力，谁就能把这层能力差重新拉开。</text>
+<text x="138" y="644" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="32" fill="#1F2933" font-weight="normal" text-anchor="start">这不是能力问题，是产能与资本问题——OpenAI 官方那份</text>
+<text x="138" y="692" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="32" fill="#1F2933" font-weight="normal" text-anchor="start">Skydive 就是按套餐与周时长计价的。</text>
+<rect x="56" y="732" width="968" height="230" rx="12" fill="#FFF3EC" stroke="#F3C79A" stroke-width="2"/>
+<text x="138" y="790" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="36" fill="#ff6b35" font-weight="bold" text-anchor="start">往下：把模型送进真实世界</text>
+<circle cx="98" cy="778" r="22" fill="#ff6b35"/>
+<text x="98" y="786" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="32" fill="#FFFFFF" font-weight="bold" text-anchor="middle">C</text>
+<text x="138" y="844" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="32" fill="#1F2933" font-weight="normal" text-anchor="start">系统边界画在哪、失败半径多大、谁来兜底、审计留不留痕—</text>
+<text x="138" y="892" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="32" fill="#1F2933" font-weight="normal" text-anchor="start">—这些没有一项会随模型变强而变好。桌面 agent 把这一点</text>
+<text x="138" y="940" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="32" fill="#1F2933" font-weight="normal" text-anchor="start">摆在明面上：它能自己点，但你得能验、能撤、能追。</text>
+<rect x="56" y="984" width="968" height="158" rx="12" fill="#FFF3EC" stroke="#ff6b35" stroke-width="3"/>
+<text x="90" y="1036" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="32" fill="#ff6b35" font-weight="bold" text-anchor="start">所以可搬走的判断只有一条：别再把时间花在「把工具用得更</text>
+<text x="90" y="1084" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="32" fill="#ff6b35" font-weight="bold" text-anchor="start">熟练」上，花在「哪一步必须由人拍板」。</text>
+<rect x="56" y="1170" width="968" height="142" rx="10" fill="#F7F8FA" stroke="#E3E8EE" stroke-width="2"/>
+<text x="76" y="1232" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="32" fill="#5D6B77" font-weight="normal" text-anchor="start">依据：Terminal-Bench 4.1 与定价口径见 OpenAI 官方页；工程</text>
+<text x="76" y="1280" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="32" fill="#5D6B77" font-weight="normal" text-anchor="start">判断为本文观点</text></svg>
