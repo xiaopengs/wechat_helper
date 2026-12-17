@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updatedAt": "2026-12-14T04:40:00.000000Z",
+  "updatedAt": "2026-12-17T16:06:00.000000Z",
   "topics": [
     {
       "id": "topic-20260906-001",
@@ -1688,6 +1688,59 @@
         "冯骥原文六条暴论在流传版本中有多处删改（见正文 02 节），本文按 12-12 原帖逐条引用"
       ],
       "updatedAt": "2026-12-14T12:40:00+08:00"
+    },
+    {
+      "id": "topic-20261216-001",
+      "title": "OpenAI 刚让 AI 学会自己用电脑，隔天就有人把这事儿开源了",
+      "draftTitleAtCreate": "OpenAI 刚让 AI 学会自己用电脑，隔天就有人把这事儿开源了",
+      "angle": "外来稿成稿（用户丢来一份成品 HTML，主题是 OpenAI 12-14 发布的 Skydive 与隔天开源的 Freefall / walidboulanouar/freefall）。**正文按用户 21:00 指示贴外来稿原样内容，只做微信必要的标签等价转换，一个字都没改**——所以本条登记的是那一版的实际内容与口径，不是本号重写版（重写版见 caveat）。实际发表版的核心：12 月 14 日 OpenAI 发布 Skydive（官方定义 a new interface for your computer，ChatGPT macOS 桌面 App，首发需 macOS 26+、不含 EEA/英/瑞），隔天 Freefall 以 MIT 协议出现在 GitHub（创建时间 2026-12-15T00:03:35Z）；一条流水线六环节——change-gated 屏幕流 / partial transcripts 语音 / 决策模型（addressed_to_agent、needs_replan）/ 规划模型一行一条（提示词原文「Reply with command lines ONLY: one command per line, no prose, no numbering, no markdown, no code fences.」）/ SafetyGate 四道闸（硬拒绝、必须确认的快捷键、决策模型风险分、元素名 Delete/Send/Pay/Submit 底线，密码字段不读）/ Executor 只动鼠标键盘（Dry-run / Background / Drive / Guide 四模式，Esc 连按两次经 KillSwitch 停机）；四种输入模式里 Dry-run 只汇报不注入、Guide 从不代替你动手。行业面：按席位收费退潮（BCG×Stripe×AWS 2026-10：2000 多家企业里 49% 高增长、57% 超高速增长已用混合定价；Salesforce Agentforce 三套价：按对话 $2 / 10 万 credits $500 每 action 20 credits / 按用户 $5 每月）；代码变便宜但「知道该敲什么、怎么验对」没变便宜（Anthropic Claude Code 使用研究：用户做约 70% 规划决策、Claude 做约 80% 执行决策，严格验证成功率新手 15% vs 中等及以上 28–33%，修 bug 会话占比 33%→19%；GitHub 2025-05 把 issue 分配给 Copilot、Actions 云环境干活、提交 draft PR 人工审核后才进 CI/CD）；反方（Stack Overflow 2026：73% 每天用但只有 48% 「能轻易验证才信」、16% 信多数任务不含重要决策；DORA 2025：90% 在用、80%+ 觉得提速、30% 低信任；METR 2025-07：16 名资深开源开发者 246 个真实 issue，允许用 AI 后反而慢 19%，事前以为快 24%、事后仍自认快 20%；Gartner：2027 年底超 40% agentic AI 项目会被取消）。",
+      "outline": [
+        "01 引子：周一早九点半运营姑娘对着电脑说一句话，鼠标自己动起来，停在最后一步问「发不发」",
+        "02 时间线：12-14 OpenAI 发 Skydive（macOS 桌面 App，macOS 26+，不含 EEA/英/瑞）→ 隔天 00:03:35Z Freefall 出现在 GitHub（MIT），一天涨到 1.1 万星；订阅 vs 开源两笔账（Pro 100/200/500 美元）",
+        "03 拆开看：六个环节流水线，逐个点名源码真名（change-gated / partial transcripts / addressed_to_agent / needs_replan / SafetyGate / Executor / KillSwitch）",
+        "04 两个关键设计：规划模型「一行一条、边写边交」与决策模型分工（Decisions API 736ms vs Responses API 2619ms，单次非基准测试）；--decider 可换 OpenAI Decisions API / structured / Jev / 本地启发式",
+        "05 安全闸四道：硬拒绝 / 必须确认的快捷键 / 决策模型风险分（拿不到分按要确认）/ 元素名底线；低分不覆盖前两道；急停 Esc 两次；confirmations=False 可被用户关掉",
+        "06 与 Skydive 的关系：官方那条路 vs 开源这条路；编排层门槛在降，真正的门槛是可靠性、权限、审计、成本",
+        "07 移动端架构师视角：仓库无 Android/iOS 客户端（clients/ 只有 linux/windows/brain/core，app/ 是 176 个文件的 Swift macOS App）；往手机搬会撞三处摩擦——权限粒度、后台存活与电量、可确认性；值得抄的是三件事的分工",
+        "08 范式：AI 从「嘴替」变「手替」；稀缺性从「会用 AI」这层同时归零，只剩往上（模型与算力）与往下（把模型送进真实世界）两头",
+        "09 软件业会不会消亡：界面护城河被绕过、按席位收租退潮、写代码变便宜但判断与验证没变便宜；反方证明的是「慢」不是「不会」",
+        "10 最后：普通人练「说清楚 + 会验收」；做软件的人问「如果明天用户改用 agent 来操作，你的产品还剩什么」",
+        "11 参考与数据口径（star 11,610 / fork 2,056 / open issue 799 为 2026-12-16 17:03 快照）"
+      ],
+      "difficulty": "⭐⭐⭐⭐",
+      "figures": {
+        "count": 2,
+        "note": "正文 2 张图（外来稿自带）：① GitHub 仓库主页实拍；② 外来稿那张自绘架构图。本号本轮另出 2 张自制 SVG→PNG（流水线图、稀缺性上移图），因用户要求贴原文而未采用，但已随稿入库（assets/fig1_pipeline.{svg,png}、assets/fig2_scarcity.{svg,png}），随时可替换。封面走 gzh-cover 流程：满版 21:9 无字场景图（MiniMax image-01，teal-lab 色板，seed 7）+ PIL 合成中文标题带；标题带按外来稿原标题重合成一次（标题落点由重写版的判断句改为事实句），终检自动 7 项全过（ink 0.2% / 对比度 218 / 底边跳变 7 / 暗像素 14% / 冷白 14.6%）。",
+        "altCompleted": 0
+      },
+      "source": "外来稿成稿：用户丢来的成品 HTML（带「一键复制到公众号」工具条 + 2 张 base64 内嵌图），原件归档 草稿/_outputs/freefall-computeruse-20261216/外来稿原件.html。草稿箱 mid …q1Ny7w7JdVIelf7cL90bunQE_yhcbKtScuFOct0SSz（正文 20560 字符 / 2 图；封面 assets/cover_final.png，永久素材 media_id ZcYQQnSQkYyxy87FVQTFQvSKykJ8l0mOyayT9In35myEVT74t0zYbl1dxiKZGapY）+ 仓库源码逐处核对（walidboulanouar/freefall，v0.2.0 / commit 3353e62；src/freefall/brain/loop.py、brain/prompt.py、safety/gate.py、decide/local.py、clients/brain/gate/src/rules.rs、protocol/freefall-protocol.v1.json）+ 外部 13 条数据回一手源核验 + 用户后台「已发表内容」列表截图",
+      "status": "published",
+      "createdAt": "2026-12-16T21:11:00+08:00",
+      "selectedAt": "2026-12-16T21:11:00+08:00",
+      "publishedAt": "2026-12-16T21:42:00+08:00",
+      "publishedAtSource": "backend-screenshot",
+      "publishedAtNote": "发表时刻来自用户后台「已发表内容」列表截图，列表条目标注 2026/12/16 21:42 ⇒ 直接取该值，不是窗口推断（上界/下界都是它）。证据窗口下界 2026-12-16 21:11（草稿建成的 update_time，同稿 create_draft 回读校验全绿）；上界 2026-12-16 21:42（后台列表所示发表时刻）。本号从未调 publish_draft ⇒ 无 publish_id 可查，publishedMediaId 留 null。另注：21:11 之前那版（同题但正文为本号重写版，mid …kJNDQBW4lZEbhjdYa7tja6b9eK86wYqzL6L6Rw4N7BU）已被用户删除（40007），其封面永久素材已手动 del_material 清理，不属发表记录。",
+      "verificationState": "① 2026-12-16 21:11 create_draft 回读校验：title/author/digest/thumb 一致、正文 20560 字符、data-src 2 且全为 mmbiz 链、base64 残留 0、非白名单标签 0、裸 <p> 0、占位符 0、U+FFFD 0、本地路径残留 0、标题重复 0、摘要半角宽 64（上限 120）；② 2026-12-18 00:06 复查：该 media_id 的 get_draft 回 40007 invalid media_id，同期对照组草稿 get_draft 回 success ⇒ 端点与凭证整体正常，该稿确已离开草稿箱；③ 草稿箱全量翻页（38 条）确认同题草稿 0 条 ⇒ 无重复发表风险；④ 用户后台「已发表内容」列表截图确认已发表，标题与所建草稿逐字一致（未被后台改过标题）。",
+      "wechatDraftMediaId": "ZcYQQnSQkYyxy87FVQTFQsp1Ny7w7JdVIelf7cL90bunQE_yhcbKtScuFOct0SSz",
+      "publishedMediaId": null,
+      "readData": {
+        "publishedAt": "2026-12-16 21:42",
+        "views": 2,
+        "comments": 0,
+        "likes": 1,
+        "shares": 0,
+        "favorites": 0,
+        "note": "读数取自用户后台「已发表内容」列表截图（2026-12-18 00:06 截取），按图标序位 👁阅读→💬留言→👍点赞→↗分享→♡收藏 读取。发表后仅约 46 小时（12-16 21:42 → 12-18 00:06），读数尚在起量期。publishedAt 用的是平台列表给出的时刻（精确到分），不是推断值。"
+      },
+      "caveats": [
+        "**正文是外来稿原样内容**（用户 21:00 明确指示「直接将 html 的内容贴进去到草稿」），本号只做了微信必要的标签等价转换，未改一字。因此下面这些核出来的问题在已发表版本里仍然存在：架构图与正文用了源码里不存在的名字 ChangeGate / VAD / confirmed_to_agent；「2,081 个 pytest」「96×60 灰度缩略图」「差异阈值 1.5」「最长 2 秒心跳」「0.7 概率阈值」五项在仓库里查不到出处（仓库实为 tests/ 下 155 个 test_*.py）。已在发布前把异议写入 ledger 并当面告知用户，用户选择保留原文。",
+        "本号另有一版核校过的重写稿（正文 23772 字符、3 图、含两张自制 SVG 架构图），已随稿入库（草稿/_outputs/freefall-computeruse-20261216/），随时可发第二篇或做修订版；但两者角度接近，二选一，勿同时发",
+        "已发表版本正文含外部数据的若干处口径问题（73% 的分母是「用 AI 编码助手/agent 的开发者」非全体受访者；17–26 倍是动作响应速度非端到端提速；5/10/25/2.7 小时是共享额度折算上限非硬性周限额；DORA 2025 官方博文原话是「与更高交付吞吐量正相关」；Anthropic 那份是 Claude Code 专项研究），这些在重写版已全部修正",
+        "star 11,610 / fork 2,056 / open issue 799 为 2026-12-16 17:03 取数快照，实时变化",
+        "「#1 open-source alternative to OpenAI Skydive」与「用 Skydive 30 分钟搭出来」为项目方自述，未独立核实",
+        "封面提示词有 1500 字符硬上限（teal-lab 色板 + 共享脚本固定段落 ≈ 1329，留给 scene 仅 ~171 字），且 MiniMax image-01 会给「方块」这类物件自行长出字母（第一版方块上长出字母 C），inpaint 擦除会擦花 ⇒ 正解是换载体（方块→球体）而非擦除"
+      ],
+      "updatedAt": "2026-12-18T00:06:00+08:00"
     }
   ]
 }

@@ -10,7 +10,9 @@
 | 封面 | assets/cover_final.png（满版 21:9 场景图 + PIL 中文标题带，teal-lab 色板，seed 7，标题带按原标题重合成） |
 | 草稿 media_id | `ZcYQQnSQkYyxy87FVQTFQsp1Ny7w7JdVIelf7cL90bunQE_yhcbKtScuFOct0SSz` |
 | 封面 media_id | `ZcYQQnSQkYyxy87FVQTFQvSKykJ8l0mOyayT9In35myEVT74t0zYbl1dxiKZGapY` |
-| 状态 | **已入草稿箱，未发表**。本号无 freepublish 权限，发表需用户在后台手工点 |
+| 状态 | **已发表**（2026-12-16 21:42，用户后台「已发表内容」列表截图确认） |
+| 读数 | 👁 2 / 💬 0 / 👍 1 / ↗ 0 / ♡ 0（2026-12-18 00:06 截图时点，发表后约 46 小时） |
+| 池登记 | `topic-20261216-001`（status=published，publishedAtSource=backend-screenshot） |
 
 ## 〇、第二轮：用户 21:00 指示「直接将 html 的内容贴进去到草稿」
 
@@ -123,3 +125,25 @@ OpenMinis 浏览器沙箱（11/14）、ML Kit 端侧（11/11）。
 6. **封面提示词 1500 字符硬上限**：teal-lab 色板 + 共享脚本的固定段落 ≈ 1329，
    留给 scene 的只有 ~171；我第一版 scene 写了 287 字 ⇒ API 直接拒。
    ⇒ **写脚本就把 `assert len(PROMPT) < 1500` 加进去**，别等 API 拒了再回头删。
+
+
+## 三、发表后登记（2026-12-18 00:06）
+
+用户发来后台「已发表内容」列表截图 ⇒ **已发表**，时刻 2026-12-16 21:42。
+
+发表后核账（三步）：
+1. `get_draft` 本篇 media_id ⇒ **40007 invalid media_id**（已离箱）；
+   同期对照组草稿 `get_draft` ⇒ success ⇒ 端点与凭证整体正常，不是接口坏了。
+2. 草稿箱全量翻页（38 条）⇒ 同题草稿 **0 条**，无重复发表风险。
+3. 标题与所建草稿**逐字一致** ⇒ 后台没被改过标题。
+
+选题池登记：`topic-20261216-001`，status=published。
+- `publishedAt` = 2026-12-16T21:42:00+08:00，source=`backend-screenshot`
+  （这次比 ML Kit 那条强：截图直接给了到分的时刻，不用再取窗口上界）
+- `readData` 五项读数取自同一张截图的图标序位
+- `publishedMediaId` 留 null（本号从未调 publish_draft，无 publish_id 可查）
+- `caveats` 记了三条要紧的：① 已发表版本正文是**外来稿原样内容**，
+  `ChangeGate`/`VAD`/`confirmed_to_agent` 三个不存在的名字与五个查不到出处的数字**仍在**，
+  用户知情后选择保留原文；② 本号另有一版核校过的重写稿随稿入库，但角度接近，
+  **二选一，勿同时发**；③ 已发表版本正文那几处外部数据口径问题
+  （73% 的分母 / 17–26 倍口径 / 每周时长算法 / DORA 原话 / Claude Code 专项）在重写版已修正。

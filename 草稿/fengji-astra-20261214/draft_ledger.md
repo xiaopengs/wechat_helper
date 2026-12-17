@@ -4,8 +4,9 @@
 | --- | --- | --- | --- |
 | 2026-12-14 | GPT-6.3 Astra 之后，谁用 SOTA 都差不多 | `ZcYQQnSQkYyxy87FVQTFQp8ROV0vFbtMnisF8ubRTTqI9KeWOvj1u7dRx1B-bnbN` | `ZcYQQnSQkYyxy87FVQTFQpBlm9t938AvR0XtbC8vxh4Tx7uIbkTl-OVyTeRYT-xn` |
 
-状态：**已推进草稿箱，未发表**。本号无 freepublish 权限，发表需用户在后台手工点。
-池登记等用户确认发表后再做（`publishedAtSource=user-confirmed` + 证据窗口口径）。
+状态：**已发表**（2026-12-14 08:44，来源：后台「已发表内容」列表截图 12-14 12:40 采集）。
+池内条目 `topic-20261214-001`；后台发表前改过标题，最终题「厉害的是Ai，不是许愿给Ai的你」，
+推稿原题留 `draftTitleAtCreate`。读数 53 / 未开启 / 1 / 3 / 0。
 
 ## 素材出处（引用稿，务必留档）
 
@@ -25,7 +26,8 @@
 
 ## 待登记字段（用户确认发表后直接进池，不用重做分析）
 
-- **建议 id**：`topic-20261214-002`（按「选题登记日」编号，与前一篇 `topic-20261214-001` 连号）
+- **实际 id**：`topic-20261214-001`（发表日与登记日同为 12-14 ⇒ 按发表日编号；
+  该号由同日登记的 ML Kit 那条腾出，后者真实发表日为 12-11，已重编号为 `topic-20261111-001`）
 - **title**：GPT-6.3 Astra 之后，谁用 SOTA 都差不多
 - **angle**：从冯骥评 GPT-6.3 Astra 的六条「暴论」切入，拆这轮能力与成本双降之后稀缺性的位置迁移：
   能力没出现断层（Terminal-Bench 4.1 67.3% vs Fable 5.2 65.8%）但成本塌了一个数量级（$4.40/task vs $49.98），
