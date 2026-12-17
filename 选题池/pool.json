@@ -1718,7 +1718,7 @@
       "createdAt": "2026-12-16T21:11:00+08:00",
       "selectedAt": "2026-12-16T21:11:00+08:00",
       "publishedAt": "2026-12-16T21:42:00+08:00",
-      "publishedAtSource": "backend-screenshot",
+      "publishedAtSource": "backend-published-list",
       "publishedAtNote": "发表时刻来自用户后台「已发表内容」列表截图，列表条目标注 2026/12/16 21:42 ⇒ 直接取该值，不是窗口推断（上界/下界都是它）。证据窗口下界 2026-12-16 21:11（草稿建成的 update_time，同稿 create_draft 回读校验全绿）；上界 2026-12-16 21:42（后台列表所示发表时刻）。本号从未调 publish_draft ⇒ 无 publish_id 可查，publishedMediaId 留 null。另注：21:11 之前那版（同题但正文为本号重写版，mid …kJNDQBW4lZEbhjdYa7tja6b9eK86wYqzL6L6Rw4N7BU）已被用户删除（40007），其封面永久素材已手动 del_material 清理，不属发表记录。",
       "verificationState": "① 2026-12-16 21:11 create_draft 回读校验：title/author/digest/thumb 一致、正文 20560 字符、data-src 2 且全为 mmbiz 链、base64 残留 0、非白名单标签 0、裸 <p> 0、占位符 0、U+FFFD 0、本地路径残留 0、标题重复 0、摘要半角宽 64（上限 120）；② 2026-12-18 00:06 复查：该 media_id 的 get_draft 回 40007 invalid media_id，同期对照组草稿 get_draft 回 success ⇒ 端点与凭证整体正常，该稿确已离开草稿箱；③ 草稿箱全量翻页（38 条）确认同题草稿 0 条 ⇒ 无重复发表风险；④ 用户后台「已发表内容」列表截图确认已发表，标题与所建草稿逐字一致（未被后台改过标题）。",
       "wechatDraftMediaId": "ZcYQQnSQkYyxy87FVQTFQsp1Ny7w7JdVIelf7cL90bunQE_yhcbKtScuFOct0SSz",
